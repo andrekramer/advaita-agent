@@ -1,0 +1,221 @@
+{
+  "absence": {
+    "A": {
+      "intervention_brier": 0.8766367808724338,
+      "intervention_logloss": 3.9723099512406987,
+      "normal_brier": 0.004298229944537079,
+      "normal_logloss": 0.0978107690425428,
+      "probabilities": [
+        0.9325879634399208,
+        0.9332171347079087,
+        0.9338413318580318,
+        0.9344605774692729,
+        0.935074894340007,
+        0.9356843054806623,
+        0.06371116589354021
+      ]
+    },
+    "N": {
+      "intervention_brier": 0.9797370509558976,
+      "intervention_logloss": 6.617647551729603,
+      "normal_brier": 0.00010411386579187424,
+      "normal_logloss": 0.01479631645839761,
+      "probabilities": [
+        0.989776080093249,
+        0.9897828569692592,
+        0.9897896294468949,
+        0.9897963975288868,
+        0.989803161217964,
+        0.9898099205168538,
+        0.010183324571717707
+      ]
+    },
+    "frequency": {
+      "intervention_brier": 0.020636058352885154,
+      "intervention_logloss": 0.22373184677932043,
+      "normal_brier": 0.122449612282252,
+      "normal_logloss": 0.5916764942848307,
+      "probabilities": [
+        0.856347438752784,
+        0.856347438752784,
+        0.856347438752784,
+        0.856347438752784,
+        0.856347438752784,
+        0.856347438752784,
+        0.856347438752784
+      ]
+    }
+  },
+  "all_gates": true,
+  "gates": {
+    "absence": true,
+    "observer_economy": true,
+    "observer_gain": true,
+    "observer_identification": true,
+    "persistence_fixed": true,
+    "persistence_redrawn": true
+  },
+  "observer": {
+    "adaptive": {
+      "brier": 0.09141883197585769,
+      "correct": 0.9921875,
+      "elapsed": 124.1796875,
+      "expected_logloss": 0.4731869410322506,
+      "logloss": 0.47382333693516276,
+      "probes": 3.8203125,
+      "true_weight": 0.9942271550283995
+    },
+    "disagreement": {
+      "brier": 0.25,
+      "correct": 0,
+      "elapsed": 128,
+      "expected_logloss": 1.0,
+      "logloss": 1.0,
+      "probes": 0,
+      "true_weight": 0.5
+    },
+    "fixed_eight": {
+      "brier": 0.09142377405430442,
+      "correct": 0.9921875,
+      "elapsed": 120,
+      "expected_logloss": 0.4731891943244311,
+      "logloss": 0.47386095921418925,
+      "probes": 8,
+      "true_weight": 0.9953106143320949
+    },
+    "one_only": {
+      "brier": 0.09007812500000001,
+      "correct": 1,
+      "elapsed": 96,
+      "expected_logloss": 0.46899559358928117,
+      "logloss": 0.4693051565777033,
+      "probes": 32,
+      "true_weight": 1.0
+    },
+    "random_eight": {
+      "brier": 0.0913845603980116,
+      "correct": 0.9921875,
+      "elapsed": 120,
+      "expected_logloss": 0.47318355799029005,
+      "logloss": 0.473650506965826,
+      "probes": 8,
+      "true_weight": 0.9954023173846155
+    },
+    "two_only": {
+      "brier": 0.25,
+      "correct": 0,
+      "elapsed": 128,
+      "expected_logloss": 1.0,
+      "logloss": 1.0,
+      "probes": 0,
+      "true_weight": 0.5
+    }
+  },
+  "observer_gain_of_adaptive_over": {
+    "disagreement": {
+      "lower": 0.5126512924789147,
+      "mean": 0.5261766630648372,
+      "upper": 0.537778722852507
+    },
+    "fixed_eight": {
+      "lower": -3.930444427941446e-05,
+      "mean": 3.762227902645273e-05,
+      "upper": 0.0001305719093838767
+    },
+    "one_only": {
+      "lower": -0.01359711017866173,
+      "mean": -0.004518180357459475,
+      "upper": 7.60729396041761e-05
+    },
+    "random_eight": {
+      "lower": -0.013536484620790995,
+      "mean": -0.00017282996933676732,
+      "upper": 0.013116922691381188
+    },
+    "two_only": {
+      "lower": 0.5126512924789147,
+      "mean": 0.5261766630648372,
+      "upper": 0.537778722852507
+    }
+  },
+  "persistence": {
+    "fixed": {
+      "A": {
+        "brier": 0.16990401759282436,
+        "gain_over_fair": {
+          "lower": 0.21878243745992823,
+          "mean": 0.26466445579280967,
+          "upper": 0.3081515942814673
+        },
+        "logloss": 0.7353355442071903
+      },
+      "N": {
+        "brier": 0.16926476967718387,
+        "gain_over_fair": {
+          "lower": 0.22148889807399996,
+          "mean": 0.26738848037800605,
+          "upper": 0.3110299558311608
+        },
+        "logloss": 0.732611519621994
+      },
+      "cumulative": {
+        "brier": 0.16925883319388582,
+        "gain_over_fair": {
+          "lower": 0.22150675196755265,
+          "mean": 0.26740708428096055,
+          "upper": 0.3110645982161627
+        },
+        "logloss": 0.7325929157190395
+      },
+      "fair": {
+        "brier": 0.25,
+        "gain_over_fair": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "upper": 0.0
+        },
+        "logloss": 1.0
+      },
+      "mean_abs_r": 0.018560284894347204
+    },
+    "redrawn": {
+      "A": {
+        "brier": 0.25128460445846235,
+        "gain_over_fair": {
+          "lower": -0.004065493469982988,
+          "mean": -0.0037365730303470044,
+          "upper": -0.003416913569809346
+        },
+        "logloss": 1.003736573030347
+      },
+      "N": {
+        "brier": 0.2503978479437786,
+        "gain_over_fair": {
+          "lower": -0.0013365672141733504,
+          "mean": -0.0011511715990909568,
+          "upper": -0.0009712155176158635
+        },
+        "logloss": 1.001151171599091
+      },
+      "cumulative": {
+        "brier": 0.25038949612749983,
+        "gain_over_fair": {
+          "lower": -0.0013237133275423177,
+          "mean": -0.001126968709870147,
+          "upper": -0.0009331468864295089
+        },
+        "logloss": 1.00112696870987
+      },
+      "fair": {
+        "brier": 0.25,
+        "gain_over_fair": {
+          "lower": 0.0,
+          "mean": 0.0,
+          "upper": 0.0
+        },
+        "logloss": 1.0
+      },
+      "mean_abs_r": 0.022858257001584007
+    }
+  }
+}

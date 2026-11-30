@@ -1,0 +1,937 @@
+{
+  "conditions": {
+    "double": {
+      "arms": {
+        "fixed": {
+          "choice_seconds": 2.349105488974601e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24267276716820987,
+              "native_expected_loss": 1.074626845197397,
+              "native_loss": 1.0725994304442101,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.6463426992651464,
+              "mixture_loss": 0.6758620404783531,
+              "native_brier": 0.21017143474175884,
+              "native_expected_loss": 0.8853556878352343,
+              "native_loss": 0.8832297851053627,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.759584385479596,
+              "mixture_loss": 0.6903400686749971,
+              "native_brier": 0.18527875520374917,
+              "native_expected_loss": 0.7866566531125949,
+              "native_loss": 0.7842204842579987,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.8071380217186541,
+              "mixture_loss": 0.7079731436846034,
+              "native_brier": 0.14850419799089887,
+              "native_expected_loss": 0.6683293889686014,
+              "native_loss": 0.6655043905760192,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.4702985024469444,
+              "mixture_loss": 0.7128425608711673,
+              "native_brier": 0.226376715060618,
+              "native_expected_loss": 0.9693284321600655,
+              "native_loss": 0.9672558477875577,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5334050716555794
+        },
+        "inspector": {
+          "choice_seconds": 0.08282856812547834,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24267276716820987,
+              "native_expected_loss": 1.074626845197397,
+              "native_loss": 1.0725994304442101,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.9989006804412763,
+              "mixture_loss": 0.7790343435418327,
+              "native_brier": 0.2118768436467065,
+              "native_expected_loss": 0.9153731620864959,
+              "native_loss": 0.9123682195418238,
+              "spent": 6.40625
+            },
+            "32": {
+              "max_posterior": 0.9989006804412763,
+              "mixture_loss": 0.7790343435418327,
+              "native_brier": 0.21027208200808414,
+              "native_expected_loss": 0.9038400441739479,
+              "native_loss": 0.9009703835927853,
+              "spent": 6.40625
+            },
+            "64": {
+              "max_posterior": 0.9989006804412763,
+              "mixture_loss": 0.7790343435418327,
+              "native_brier": 0.20691647328916735,
+              "native_expected_loss": 0.8827084809035328,
+              "native_loss": 0.8801268386830798,
+              "spent": 6.40625
+            },
+            "8": {
+              "max_posterior": 0.9453203099664171,
+              "mixture_loss": 0.785924792801848,
+              "native_brier": 0.21539238965886393,
+              "native_expected_loss": 0.9332152348675637,
+              "native_loss": 0.9301023483828299,
+              "spent": 6
+            }
+          },
+          "execution_seconds": 0.26738736331572
+        },
+        "inspector_spend": {
+          "choice_seconds": 0.08388494023347448,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24267276716820987,
+              "native_expected_loss": 1.074626845197397,
+              "native_loss": 1.0725994304442101,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.9999960672555848,
+              "mixture_loss": 0.7792061882725163,
+              "native_brier": 0.1879959444906945,
+              "native_expected_loss": 0.8416234710171279,
+              "native_loss": 0.8378970911199487,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.9999999999999952,
+              "mixture_loss": 0.7792067295183904,
+              "native_brier": 0.17438325776191785,
+              "native_expected_loss": 0.7949820195974273,
+              "native_loss": 0.7910279176487738,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 1.0,
+              "mixture_loss": 0.7792067295183908,
+              "native_brier": 0.16576620352913396,
+              "native_expected_loss": 0.7562731806375492,
+              "native_loss": 0.7522191192809764,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.9458050170205914,
+              "mixture_loss": 0.7859899143713772,
+              "native_brier": 0.20901845165619568,
+              "native_expected_loss": 0.9127617180806503,
+              "native_loss": 0.909398148957635,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.6202225820034073
+        },
+        "native_uncertainty": {
+          "choice_seconds": 0.0038574864047404844,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24267276716820987,
+              "native_expected_loss": 1.074626845197397,
+              "native_loss": 1.0725994304442101,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.4777507516952606,
+              "mixture_loss": 0.845085736866038,
+              "native_brier": 0.2229266680050068,
+              "native_expected_loss": 0.9920693908129475,
+              "native_loss": 0.9893253096402608,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.6828082797340748,
+              "mixture_loss": 0.8136170766824024,
+              "native_brier": 0.20483037503940094,
+              "native_expected_loss": 0.9199389455747045,
+              "native_loss": 0.9165135328070653,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.8372832424853133,
+              "mixture_loss": 0.7924293531095924,
+              "native_brier": 0.17838423132185105,
+              "native_expected_loss": 0.8115727943586177,
+              "native_loss": 0.8078403101207591,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.3980575684526878,
+              "mixture_loss": 0.8802223046918821,
+              "native_brier": 0.2332408004239629,
+              "native_expected_loss": 1.0346660077260144,
+              "native_loss": 1.032217471759035,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5394933605948609
+        },
+        "passive": {
+          "choice_seconds": 1.3360187949729152e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24267276716820987,
+              "native_expected_loss": 1.074626845197397,
+              "native_loss": 1.0725994304442101,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24019296713681967,
+              "native_expected_loss": 1.0523504000682042,
+              "native_loss": 1.050370569320374,
+              "spent": 0
+            },
+            "32": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.23750807967596888,
+              "native_expected_loss": 1.0304619662254175,
+              "native_loss": 1.0285376141156353,
+              "spent": 0
+            },
+            "64": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.23166503906249997,
+              "native_expected_loss": 0.9889543212673467,
+              "native_loss": 0.9871639412703062,
+              "spent": 0
+            },
+            "8": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24145985770762776,
+              "native_expected_loss": 1.0634555003190487,
+              "native_loss": 1.0614508896908161,
+              "spent": 0
+            }
+          },
+          "execution_seconds": 0.16331622012330627
+        },
+        "random": {
+          "choice_seconds": 3.0003595384187065e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.9303054270946959,
+              "native_brier": 0.24267276716820987,
+              "native_expected_loss": 1.074626845197397,
+              "native_loss": 1.0725994304442101,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.8059942416258677,
+              "mixture_loss": 0.7211622837561257,
+              "native_brier": 0.21287082208276487,
+              "native_expected_loss": 0.9057175914596928,
+              "native_loss": 0.9027115797971251,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.8445667295975934,
+              "mixture_loss": 0.7103794271369954,
+              "native_brier": 0.18722198146827163,
+              "native_expected_loss": 0.7988687939747512,
+              "native_loss": 0.7959089648901494,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.9070966474353812,
+              "mixture_loss": 0.7412223124040517,
+              "native_brier": 0.15294409665019568,
+              "native_expected_loss": 0.6823226952464734,
+              "native_loss": 0.6795797554008924,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.6608192712097858,
+              "mixture_loss": 0.7649011899669103,
+              "native_brier": 0.22853375930191452,
+              "native_expected_loss": 0.9879591577803689,
+              "native_loss": 0.985339391713998,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5361185259971535
+        }
+      },
+      "inspector_native_gains": {
+        "fixed": {
+          "lower": -0.231047469454981,
+          "mean": -0.2146224481070607,
+          "upper": -0.19827108825407905
+        },
+        "native_uncertainty": {
+          "lower": -0.10658246949985116,
+          "mean": -0.07228652856232075,
+          "upper": -0.03868632647362393
+        },
+        "passive": {
+          "lower": 0.09578053573815076,
+          "mean": 0.10703710258722629,
+          "upper": 0.11868500366938207
+        },
+        "random": {
+          "lower": -0.221663558978328,
+          "mean": -0.2005470832821874,
+          "upper": -0.17896550247566825
+        }
+      },
+      "n": 32
+    },
+    "null": {
+      "arms": {
+        "fixed": {
+          "choice_seconds": 2.5790033760131337e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09564924828800155,
+              "native_expected_loss": 0.5038629731830743,
+              "native_loss": 0.49977361439934986,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.6403359068913692,
+              "mixture_loss": 0.5409052330732521,
+              "native_brier": 0.09526336163421519,
+              "native_expected_loss": 0.5013841420832728,
+              "native_loss": 0.4976689101087283,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.8017222526392686,
+              "mixture_loss": 0.4933168892049209,
+              "native_brier": 0.09486334218764451,
+              "native_expected_loss": 0.49966499829542466,
+              "native_loss": 0.4955936402203767,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.9945149787761334,
+              "mixture_loss": 0.4633825448211992,
+              "native_brier": 0.09494472140340732,
+              "native_expected_loss": 0.5000306076442177,
+              "native_loss": 0.49589109839219286,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.5805675756236446,
+              "mixture_loss": 0.53869282493218,
+              "native_brier": 0.09550269356772675,
+              "native_expected_loss": 0.502794626572315,
+              "native_loss": 0.4989078873281455,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5414673111608863
+        },
+        "inspector": {
+          "choice_seconds": 0.08325675952801248,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09564924828800155,
+              "native_expected_loss": 0.5038629731830743,
+              "native_loss": 0.49977361439934986,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.7124219608868587,
+              "mixture_loss": 0.47741228227662785,
+              "native_brier": 0.09477454175683693,
+              "native_expected_loss": 0.4999282191265587,
+              "native_loss": 0.4956105793840407,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.9776189324096255,
+              "mixture_loss": 0.463720116981953,
+              "native_brier": 0.09454625484649619,
+              "native_expected_loss": 0.49878119613219235,
+              "native_loss": 0.4944473455886332,
+              "spent": 28.625
+            },
+            "64": {
+              "max_posterior": 0.9891451831750339,
+              "mixture_loss": 0.4633959362016692,
+              "native_brier": 0.09599930393403688,
+              "native_expected_loss": 0.5045697485160313,
+              "native_loss": 0.5006595229045513,
+              "spent": 29.5
+            },
+            "8": {
+              "max_posterior": 0.4566330032896435,
+              "mixture_loss": 0.5149192779230664,
+              "native_brier": 0.09526687008922677,
+              "native_expected_loss": 0.5021521338149119,
+              "native_loss": 0.49792631556384676,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.36334162499588274
+        },
+        "inspector_spend": {
+          "choice_seconds": 0.08537904609875113,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09564924828800155,
+              "native_expected_loss": 0.5038629731830743,
+              "native_loss": 0.49977361439934986,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.7124219608868587,
+              "mixture_loss": 0.47741228227662785,
+              "native_brier": 0.09477454175683693,
+              "native_expected_loss": 0.4999282191265587,
+              "native_loss": 0.4956105793840407,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.9798756506666865,
+              "mixture_loss": 0.46371661242375295,
+              "native_brier": 0.09439290542361051,
+              "native_expected_loss": 0.4981399937345532,
+              "native_loss": 0.4937706237277213,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.9999714881712081,
+              "mixture_loss": 0.4633560025672839,
+              "native_brier": 0.09382081244776423,
+              "native_expected_loss": 0.49543795474454283,
+              "native_loss": 0.4914745672822357,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.4566330032896435,
+              "mixture_loss": 0.5149192779230664,
+              "native_brier": 0.09526687008922677,
+              "native_expected_loss": 0.5021521338149119,
+              "native_loss": 0.49792631556384676,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.6336437200588989
+        },
+        "native_uncertainty": {
+          "choice_seconds": 0.00383663392130984,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09564924828800155,
+              "native_expected_loss": 0.5038629731830743,
+              "native_loss": 0.49977361439934986,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.15710024161671554,
+              "mixture_loss": 0.5154337556225136,
+              "native_brier": 0.09326746367953248,
+              "native_expected_loss": 0.49383152695299837,
+              "native_loss": 0.48965311239207665,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.19288794560673597,
+              "mixture_loss": 0.5197752195437817,
+              "native_brier": 0.09274002365048395,
+              "native_expected_loss": 0.4909153821669455,
+              "native_loss": 0.4866597024806031,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.24131758993790886,
+              "mixture_loss": 0.5236439794586719,
+              "native_brier": 0.09217146404908105,
+              "native_expected_loss": 0.4884140260035622,
+              "native_loss": 0.4840359612590426,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.164862082381633,
+              "mixture_loss": 0.5151177938323285,
+              "native_brier": 0.09417133932793226,
+              "native_expected_loss": 0.49791525553880484,
+              "native_loss": 0.4936635951132833,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5388866133798729
+        },
+        "passive": {
+          "choice_seconds": 1.4493429262074642e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09564924828800155,
+              "native_expected_loss": 0.5038629731830743,
+              "native_loss": 0.49977361439934986,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09619668395787827,
+              "native_expected_loss": 0.5051998725715503,
+              "native_loss": 0.5012570964492201,
+              "spent": 0
+            },
+            "32": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09695341080691834,
+              "native_expected_loss": 0.507857644385748,
+              "native_loss": 0.5040706572560447,
+              "spent": 0
+            },
+            "64": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.0993438720703125,
+              "native_expected_loss": 0.5179438003902828,
+              "native_loss": 0.5144944307829812,
+              "spent": 0
+            },
+            "8": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09590014764136497,
+              "native_expected_loss": 0.5043786856652707,
+              "native_loss": 0.5003614563152806,
+              "spent": 0
+            }
+          },
+          "execution_seconds": 0.1628261054338509
+        },
+        "random": {
+          "choice_seconds": 3.5060400477959774e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.508524240214279,
+              "native_brier": 0.09564924828800155,
+              "native_expected_loss": 0.5038629731830743,
+              "native_loss": 0.49977361439934986,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.497980991402498,
+              "mixture_loss": 0.5413649164563915,
+              "native_brier": 0.0952896400999431,
+              "native_expected_loss": 0.5018847300725601,
+              "native_loss": 0.49757087070087597,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.7294776950877883,
+              "mixture_loss": 0.5150092985514689,
+              "native_brier": 0.09541082612649666,
+              "native_expected_loss": 0.5021107078284139,
+              "native_loss": 0.49739504739124263,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.9527821585118114,
+              "mixture_loss": 0.4684509883642366,
+              "native_brier": 0.09519393010738166,
+              "native_expected_loss": 0.5003895552460187,
+              "native_loss": 0.4959887423405158,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.3692438326435671,
+              "mixture_loss": 0.5407721319661786,
+              "native_brier": 0.09564423230825037,
+              "native_expected_loss": 0.5035003677629212,
+              "native_loss": 0.4992757638846223,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5474049792119331
+        }
+      },
+      "inspector_native_gains": {
+        "fixed": {
+          "lower": -0.009563844763047422,
+          "mean": -0.004768424512358389,
+          "upper": 0.00030296123554860235
+        },
+        "native_uncertainty": {
+          "lower": -0.020779003818043942,
+          "mean": -0.016623561645508676,
+          "upper": -0.012217089937356793
+        },
+        "passive": {
+          "lower": 0.01070494015881933,
+          "mean": 0.013834907878429956,
+          "upper": 0.016625201285460495
+        },
+        "random": {
+          "lower": -0.00904695478585727,
+          "mean": -0.0046707805640354705,
+          "upper": -0.00041696609966484013
+        }
+      },
+      "n": 32
+    },
+    "single": {
+      "arms": {
+        "fixed": {
+          "choice_seconds": 2.5454717615502886e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16930342309268903,
+              "native_expected_loss": 0.7886052358525205,
+              "native_loss": 0.7859194133863701,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.8539137728383922,
+              "mixture_loss": 0.5097246243909342,
+              "native_brier": 0.15267710384003033,
+              "native_expected_loss": 0.6930118636932957,
+              "native_loss": 0.6904734882317557,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.9620794851761567,
+              "mixture_loss": 0.4681930167057816,
+              "native_brier": 0.14040480050307497,
+              "native_expected_loss": 0.6441258999530418,
+              "native_loss": 0.6412228470307628,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.9999515335275417,
+              "mixture_loss": 0.4635019351487803,
+              "native_brier": 0.12246673740636009,
+              "native_expected_loss": 0.5860985383493962,
+              "native_loss": 0.5831095426292654,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.6403622579251694,
+              "mixture_loss": 0.5741270946177807,
+              "native_brier": 0.161134575310285,
+              "native_expected_loss": 0.736842377575458,
+              "native_loss": 0.7341861907850281,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5368140469054197
+        },
+        "inspector": {
+          "choice_seconds": 0.0824226695640391,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16930342309268903,
+              "native_expected_loss": 0.7886052358525205,
+              "native_loss": 0.7859194133863701,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.9713146885152765,
+              "mixture_loss": 0.47252526180997584,
+              "native_brier": 0.14191109429980486,
+              "native_expected_loss": 0.6512052003346567,
+              "native_loss": 0.6479245403919053,
+              "spent": 7.6875
+            },
+            "32": {
+              "max_posterior": 0.9973302664804408,
+              "mixture_loss": 0.47220510918366176,
+              "native_brier": 0.1412000480208778,
+              "native_expected_loss": 0.648561562021412,
+              "native_loss": 0.6454074120987299,
+              "spent": 8.40625
+            },
+            "64": {
+              "max_posterior": 0.9989120663114073,
+              "mixture_loss": 0.4635088998781901,
+              "native_brier": 0.14067138031898996,
+              "native_expected_loss": 0.6467118921234026,
+              "native_loss": 0.644066432223756,
+              "spent": 8.625
+            },
+            "8": {
+              "max_posterior": 0.8921448821730273,
+              "mixture_loss": 0.4928179023142893,
+              "native_brier": 0.14545378614718862,
+              "native_expected_loss": 0.6662136256410817,
+              "native_loss": 0.6628865494195738,
+              "spent": 6.4375
+            }
+          },
+          "execution_seconds": 0.2753890833027981
+        },
+        "inspector_spend": {
+          "choice_seconds": 0.0830148841450864,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16930342309268903,
+              "native_expected_loss": 0.7886052358525205,
+              "native_loss": 0.7859194133863701,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.9722798641369873,
+              "mixture_loss": 0.4725158061652919,
+              "native_brier": 0.12076365964584737,
+              "native_expected_loss": 0.5857188109744775,
+              "native_loss": 0.5818420744743692,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.9983745123501648,
+              "mixture_loss": 0.47219480962110083,
+              "native_brier": 0.10670644871089104,
+              "native_expected_loss": 0.543793328974412,
+              "native_loss": 0.5397228976172851,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 1.0,
+              "mixture_loss": 0.4635008505447889,
+              "native_brier": 0.10017244987190681,
+              "native_expected_loss": 0.5218454299825832,
+              "native_loss": 0.51827896483641,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.8902683121961998,
+              "mixture_loss": 0.4928745186977548,
+              "native_brier": 0.1405852372386604,
+              "native_expected_loss": 0.6507589548209303,
+              "native_loss": 0.6472218686030006,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.6144141146214679
+        },
+        "native_uncertainty": {
+          "choice_seconds": 0.00395327075420937,
+          "context_scores": 512,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16930342309268903,
+              "native_expected_loss": 0.7886052358525205,
+              "native_loss": 0.7859194133863701,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.32480292209037964,
+              "mixture_loss": 0.649884231017378,
+              "native_brier": 0.15800589085752245,
+              "native_expected_loss": 0.7414856123744772,
+              "native_loss": 0.7389329116606552,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.5074047974032546,
+              "mixture_loss": 0.5968702680040981,
+              "native_brier": 0.14492381664054865,
+              "native_expected_loss": 0.6917179299770605,
+              "native_loss": 0.6886612513228245,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.6339246436506969,
+              "mixture_loss": 0.5584989740806737,
+              "native_brier": 0.13195675790987002,
+              "native_expected_loss": 0.637947483001012,
+              "native_loss": 0.634110905859849,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.29398921204620565,
+              "mixture_loss": 0.675644354836342,
+              "native_brier": 0.16353875930380807,
+              "native_expected_loss": 0.764147496904021,
+              "native_loss": 0.7614337086212932,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5429385610714235
+        },
+        "passive": {
+          "choice_seconds": 1.6799880540929735e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16930342309268903,
+              "native_expected_loss": 0.7886052358525205,
+              "native_loss": 0.7859194133863701,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16833430855880024,
+              "native_expected_loss": 0.7782562238037842,
+              "native_loss": 0.7756716036284113,
+              "spent": 0
+            },
+            "32": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16736689450901204,
+              "native_expected_loss": 0.7687438855388181,
+              "native_loss": 0.7662654299961768,
+              "spent": 0
+            },
+            "64": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16563262939453124,
+              "native_expected_loss": 0.7531913665782148,
+              "native_loss": 0.7509394402748304,
+              "spent": 0
+            },
+            "8": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16882100011038703,
+              "native_expected_loss": 0.7833400933223118,
+              "native_loss": 0.7807042486981425,
+              "spent": 0
+            }
+          },
+          "execution_seconds": 0.16470901821230655
+        },
+        "random": {
+          "choice_seconds": 2.888147901103366e-05,
+          "context_scores": 0,
+          "curve": {
+            "0": {
+              "max_posterior": 0.1111111111111111,
+              "mixture_loss": 0.719960185052188,
+              "native_brier": 0.16930342309268903,
+              "native_expected_loss": 0.7886052358525205,
+              "native_loss": 0.7859194133863701,
+              "spent": 0
+            },
+            "16": {
+              "max_posterior": 0.7783031274073187,
+              "mixture_loss": 0.5267694383681145,
+              "native_brier": 0.1547280214207704,
+              "native_expected_loss": 0.7063470336211641,
+              "native_loss": 0.7032225287874256,
+              "spent": 16
+            },
+            "32": {
+              "max_posterior": 0.9723642026070932,
+              "mixture_loss": 0.47185806478329545,
+              "native_brier": 0.1413658229688286,
+              "native_expected_loss": 0.6508281788489231,
+              "native_loss": 0.647329722121388,
+              "spent": 32
+            },
+            "64": {
+              "max_posterior": 0.9990415090395303,
+              "mixture_loss": 0.4635119048476171,
+              "native_brier": 0.12455132063656452,
+              "native_expected_loss": 0.5927535874254505,
+              "native_loss": 0.5893431301269205,
+              "spent": 64
+            },
+            "8": {
+              "max_posterior": 0.4993996038441449,
+              "mixture_loss": 0.6049262157373255,
+              "native_brier": 0.16265270427584774,
+              "native_expected_loss": 0.7479407428475435,
+              "native_loss": 0.7449760270283948,
+              "spent": 8
+            }
+          },
+          "execution_seconds": 0.5336645806855813
+        }
+      },
+      "inspector_native_gains": {
+        "fixed": {
+          "lower": -0.06740429978942844,
+          "mean": -0.06095688959449058,
+          "upper": -0.05427067741495746
+        },
+        "native_uncertainty": {
+          "lower": -0.049059405865710656,
+          "mean": -0.00995552636390707,
+          "upper": 0.028001744361277985
+        },
+        "passive": {
+          "lower": 0.09623719908144676,
+          "mean": 0.10687300805107439,
+          "upper": 0.1179055703828418
+        },
+        "random": {
+          "lower": -0.0643324583382226,
+          "mean": -0.0547233020968355,
+          "upper": -0.044825341478986966
+        }
+      },
+      "n": 32
+    }
+  },
+  "gates": {
+    "native_economy": false,
+    "native_superiority": false,
+    "robustness": false
+  },
+  "usefulness_pending_integrity": false
+}

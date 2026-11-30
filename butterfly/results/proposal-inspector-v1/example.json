@@ -1,0 +1,348 @@
+{
+  "after": {
+    "abstention_reason": null,
+    "assumptions": [
+      "Supplied stationary binary fixture, not an empirical result."
+    ],
+    "budget": {
+      "remaining": 3,
+      "reserved": 0,
+      "spent": 1,
+      "total": 4
+    },
+    "closed_reason": null,
+    "dependency": "47cbdee4f0921fd4ba5578755498fff1d9f36493ef3ed5971d93aade822585c4",
+    "evidence": {
+      "main": [
+        "fixture/1"
+      ],
+      "selection": [
+        "held-out/1"
+      ],
+      "uses": [
+        {
+          "ids": [
+            "held-out/1"
+          ],
+          "kind": "selection",
+          "operation": "proposal-assessment/probe/1",
+          "reused": []
+        }
+      ]
+    },
+    "forecasts": [
+      {
+        "affordable": true,
+        "candidate_distributions": [
+          [
+            0.09999999999999998,
+            0.9
+          ],
+          [
+            0.9,
+            0.1
+          ]
+        ],
+        "expected_information_bits": 0.21108145213899862,
+        "information_per_cost": 0.21108145213899862,
+        "mixture_distribution": [
+          0.18000000000000005,
+          0.82
+        ],
+        "native": {
+          "binding": {
+            "channel": 0,
+            "members": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ports": [],
+            "source": "active"
+          },
+          "command": null,
+          "fast": {
+            "direction": null,
+            "strength": 0.0
+          },
+          "fast_half_life": 64,
+          "poles": [
+            0,
+            1
+          ],
+          "probability": 0.5,
+          "slow": {
+            "direction": null,
+            "strength": 0.0
+          },
+          "slow_half_life": 1024,
+          "tick": 0
+        },
+        "pairwise_probability_differences": [
+          {
+            "difference": 0.8,
+            "hypotheses": [
+              "high",
+              "low"
+            ]
+          }
+        ],
+        "probe": {
+          "action": 0,
+          "channel": 0,
+          "cost": 1,
+          "id": "local",
+          "question": "Which pole is favored?",
+          "x": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "hypotheses": [
+      {
+        "explanation": "Outcome one favored",
+        "id": "high",
+        "posterior_weight": 0.8999999999999999,
+        "prior": 1,
+        "probabilities": {
+          "local": 0.9
+        }
+      },
+      {
+        "explanation": "Outcome zero favored",
+        "id": "low",
+        "posterior_weight": 0.09999999999999998,
+        "prior": 1,
+        "probabilities": {
+          "local": 0.1
+        }
+      }
+    ],
+    "native_forecast_timing": "current state, before any next-tick decay",
+    "pending": null,
+    "proposal": {
+      "cost": 1,
+      "expected_information_bits": 0.21108145213899862,
+      "objective": "full_hypothesis_information_per_cost",
+      "probe_id": "local"
+    },
+    "schema": "proposal-inspector-1",
+    "status": "ready",
+    "tick": 0
+  },
+  "assessment": {
+    "after_loss_bits": 2.4739311883324118,
+    "assessed_at": 0,
+    "before_loss_bits": 1.0,
+    "observations": [
+      {
+        "after_loss_bits": 2.4739311883324118,
+        "after_probability": 0.82,
+        "before_loss_bits": 1.0,
+        "before_probability": 0.5,
+        "id": "held-out/1",
+        "outcome": 0,
+        "probe_id": "local"
+      }
+    ],
+    "predictive_gain_bits": -1.4739311883324118,
+    "request_id": "probe/1",
+    "task": "Fresh opposite outcome fixture",
+    "updates_posterior": false
+  },
+  "choice": {
+    "before_log_weights": [
+      -0.6931471805599453,
+      -0.6931471805599453
+    ],
+    "cost": 1,
+    "dependency": "47cbdee4f0921fd4ba5578755498fff1d9f36493ef3ed5971d93aade822585c4",
+    "expected_information_bits": 0.5310044064107189,
+    "history_ids": [],
+    "mixture_probability": 0.5,
+    "native_snapshot_probability": 0.5,
+    "probabilities": [
+      0.9,
+      0.1
+    ],
+    "probe_id": "local",
+    "reason": "Example explicit caller choice",
+    "request_id": "probe/1",
+    "selected_at": 0,
+    "status": "pending"
+  },
+  "inspection": {
+    "abstention_reason": null,
+    "assumptions": [
+      "Supplied stationary binary fixture, not an empirical result."
+    ],
+    "budget": {
+      "remaining": 4,
+      "reserved": 0,
+      "spent": 0,
+      "total": 4
+    },
+    "closed_reason": null,
+    "dependency": "47cbdee4f0921fd4ba5578755498fff1d9f36493ef3ed5971d93aade822585c4",
+    "evidence": {
+      "main": [],
+      "selection": [],
+      "uses": []
+    },
+    "forecasts": [
+      {
+        "affordable": true,
+        "candidate_distributions": [
+          [
+            0.09999999999999998,
+            0.9
+          ],
+          [
+            0.9,
+            0.1
+          ]
+        ],
+        "expected_information_bits": 0.5310044064107189,
+        "information_per_cost": 0.5310044064107189,
+        "mixture_distribution": [
+          0.5,
+          0.5
+        ],
+        "native": {
+          "binding": {
+            "channel": 0,
+            "members": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "ports": [],
+            "source": "active"
+          },
+          "command": null,
+          "fast": {
+            "direction": null,
+            "strength": 0.0
+          },
+          "fast_half_life": 64,
+          "poles": [
+            0,
+            1
+          ],
+          "probability": 0.5,
+          "slow": {
+            "direction": null,
+            "strength": 0.0
+          },
+          "slow_half_life": 1024,
+          "tick": 0
+        },
+        "pairwise_probability_differences": [
+          {
+            "difference": 0.8,
+            "hypotheses": [
+              "high",
+              "low"
+            ]
+          }
+        ],
+        "probe": {
+          "action": 0,
+          "channel": 0,
+          "cost": 1,
+          "id": "local",
+          "question": "Which pole is favored?",
+          "x": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    "hypotheses": [
+      {
+        "explanation": "Outcome one favored",
+        "id": "high",
+        "posterior_weight": 0.5,
+        "prior": 1,
+        "probabilities": {
+          "local": 0.9
+        }
+      },
+      {
+        "explanation": "Outcome zero favored",
+        "id": "low",
+        "posterior_weight": 0.5,
+        "prior": 1,
+        "probabilities": {
+          "local": 0.1
+        }
+      }
+    ],
+    "native_forecast_timing": "current state, before any next-tick decay",
+    "pending": null,
+    "proposal": {
+      "cost": 1,
+      "expected_information_bits": 0.5310044064107189,
+      "objective": "full_hypothesis_information_per_cost",
+      "probe_id": "local"
+    },
+    "schema": "proposal-inspector-1",
+    "status": "ready",
+    "tick": 0
+  },
+  "native_checkpoint_unchanged": true,
+  "result": {
+    "after_log_weights": [
+      -0.10536051565782634,
+      -2.302585092994046
+    ],
+    "before_log_weights": [
+      -0.6931471805599453,
+      -0.6931471805599453
+    ],
+    "binding_status": "ready",
+    "candidate_logloss_bits": [
+      0.15200309344504995,
+      3.321928094887362
+    ],
+    "cost": 1,
+    "dependency": "47cbdee4f0921fd4ba5578755498fff1d9f36493ef3ed5971d93aade822585c4",
+    "expected_information_bits": 0.5310044064107189,
+    "history_ids": [],
+    "mixture_logloss_bits": 1.0,
+    "mixture_probability": 0.5,
+    "native_snapshot_logloss_bits": 1.0,
+    "native_snapshot_probability": 0.5,
+    "outcome": 1,
+    "outcome_id": "fixture/1",
+    "pairwise_observed_comparisons": [
+      {
+        "difference": 0.8,
+        "hypotheses": [
+          "high",
+          "low"
+        ],
+        "log_likelihood_gain_bits": 3.169925001442312,
+        "ratio": 0.8
+      }
+    ],
+    "posterior_kl_bits": 0.5310044064107188,
+    "probabilities": [
+      0.9,
+      0.1
+    ],
+    "probe_id": "local",
+    "reason": "Example explicit caller choice",
+    "recorded_at": 0,
+    "request_id": "probe/1",
+    "selected_at": 0,
+    "status": "recorded",
+    "used_for_update": true
+  },
+  "scope": "Deterministic supplied example, not new task evidence."
+}

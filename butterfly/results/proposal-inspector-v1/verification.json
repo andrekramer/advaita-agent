@@ -1,0 +1,25 @@
+{
+  "binding_closures": {
+    "meaning_changed": 63,
+    "review_boundary": 225
+  },
+  "cell_command_opens": 12,
+  "channel_commands": 12,
+  "counts": {
+    "assessments": 333,
+    "checkpoint_equalities": 37152,
+    "inspections": 36864,
+    "observations": 18432,
+    "paired_restores": 54,
+    "pending_restores": 45,
+    "posterior_updates": 336,
+    "recorded_results": 336,
+    "reviews": 288,
+    "selections": 336
+  },
+  "frozen_native_files": 22,
+  "new_task_labels": 0,
+  "passed": true,
+  "scope": "Exact non-interference under supplied schedules; no policy usefulness claim.",
+  "trajectories": 9
+}

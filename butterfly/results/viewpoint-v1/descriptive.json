@@ -1,0 +1,1354 @@
+{
+  "example": {
+    "atoms": [
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "learned": [
+      [
+        8,
+        2
+      ],
+      [
+        10,
+        9
+      ]
+    ],
+    "queries": [
+      {
+        "class_after": 0.5,
+        "class_before": 0.5,
+        "information": [
+          0.9751790043132442,
+          0.9751790043132442
+        ],
+        "log_weights_after": [
+          -6.690498504418686,
+          -0.6956356004009718,
+          -0.6956356004009718,
+          -6.690498504418686
+        ],
+        "logloss": 1.221234938236584,
+        "mean": 0.5,
+        "probes": 1,
+        "reading": 0.2602054838392914,
+        "tick": 2049,
+        "view": 1
+      },
+      {
+        "class_after": 0.9973367179345393,
+        "class_before": 0.5,
+        "information": [
+          0.9751790043132442,
+          0.9751790043132442
+        ],
+        "log_weights_after": [
+          -5.997530184603025,
+          -8.63148086867225,
+          -0.0026672805853100723,
+          -14.626343772689966
+        ],
+        "logloss": 0.43596891652609937,
+        "mean": 0.5,
+        "probes": 2,
+        "reading": 0.8451525435234777,
+        "tick": 2050,
+        "view": 1
+      },
+      {
+        "class_after": 0.9998203735159955,
+        "class_before": 0.9973367179345393,
+        "information": [
+          0.023511022568776633,
+          0.023511022568776622
+        ],
+        "log_weights_after": [
+          -14.061571966786648,
+          -8.628993230845598,
+          -0.00017964275865778312,
+          -22.69038555487359
+        ],
+        "logloss": -0.4254486233239227,
+        "mean": 0.002485326290923196,
+        "probes": 3,
+        "reading": 0.17733882319958894,
+        "tick": 2059,
+        "view": 1
+      }
+    ],
+    "seed": 63100
+  },
+  "strata": {
+    "disjoint": {
+      "adaptive_class": {
+        "by_world": {
+          "separated": {
+            "identified": 0,
+            "side_logloss": 0.035805997918316,
+            "side_mse": 0.12053130992899563
+          },
+          "single": {
+            "identified": 0,
+            "side_logloss": 0.03630689814770735,
+            "side_mse": 0.12128264922154446
+          }
+        },
+        "failed_identifications": [
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63100
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63100
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63101
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63101
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63102
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63102
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63103
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63103
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63104
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63104
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63105
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63105
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63106
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63106
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63107
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63107
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63108
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63108
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63109
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63109
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63110
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63110
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63111
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63111
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63112
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63112
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63113
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63113
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63114
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63114
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63115
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63115
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63116
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63116
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63117
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63117
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63118
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63118
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63119
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63119
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63120
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63120
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63121
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63121
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63122
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63122
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63123
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63123
+          }
+        ],
+        "probe_histogram": {
+          "0": 48
+        },
+        "view_histogram": {
+          "0": 12288
+        }
+      },
+      "adaptive_joint": {
+        "by_world": {
+          "separated": {
+            "identified": 24,
+            "side_logloss": -0.27623636292907255,
+            "side_mse": 0.039921659122987195
+          },
+          "single": {
+            "identified": 24,
+            "side_logloss": -0.276234495624178,
+            "side_mse": 0.03992157314688362
+          }
+        },
+        "failed_identifications": [],
+        "probe_histogram": {
+          "2": 33,
+          "3": 12,
+          "4": 3
+        },
+        "view_histogram": {
+          "0": 12174,
+          "1": 114
+        }
+      },
+      "alternating_all": {
+        "by_world": {
+          "separated": {
+            "identified": 24,
+            "side_logloss": -0.27624640921638255,
+            "side_mse": 0.03992159676330267
+          },
+          "single": {
+            "identified": 24,
+            "side_logloss": -0.27624640921638255,
+            "side_mse": 0.03992159676330267
+          }
+        },
+        "failed_identifications": [],
+        "probe_histogram": {
+          "256": 48
+        },
+        "view_histogram": {
+          "1": 6144,
+          "2": 6144
+        }
+      },
+      "base_only": {
+        "by_world": {
+          "separated": {
+            "identified": 0,
+            "side_logloss": 0.035805997918316,
+            "side_mse": 0.12053130992899563
+          },
+          "single": {
+            "identified": 0,
+            "side_logloss": 0.03630689814770735,
+            "side_mse": 0.12128264922154446
+          }
+        },
+        "failed_identifications": [
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63100
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63100
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63101
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63101
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63102
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63102
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63103
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63103
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63104
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63104
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63105
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63105
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63106
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63106
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63107
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63107
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63108
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63108
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63109
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63109
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63110
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63110
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63111
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63111
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63112
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63112
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63113
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63113
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63114
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63114
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63115
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63115
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63116
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63116
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63117
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63117
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63118
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63118
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63119
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63119
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63120
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63120
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63121
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63121
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63122
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63122
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63123
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63123
+          }
+        ],
+        "probe_histogram": {
+          "0": 48
+        },
+        "view_histogram": {
+          "0": 12288
+        }
+      },
+      "fixed_eight": {
+        "by_world": {
+          "separated": {
+            "identified": 24,
+            "side_logloss": -0.27624640131158884,
+            "side_mse": 0.03992159604178695
+          },
+          "single": {
+            "identified": 24,
+            "side_logloss": -0.2762464142671081,
+            "side_mse": 0.039921596709426715
+          }
+        },
+        "failed_identifications": [],
+        "probe_histogram": {
+          "8": 48
+        },
+        "view_histogram": {
+          "0": 11904,
+          "1": 192,
+          "2": 192
+        }
+      },
+      "random_eight": {
+        "by_world": {
+          "separated": {
+            "identified": 9,
+            "side_logloss": -0.198418902522816,
+            "side_mse": 0.06077695734029085
+          },
+          "single": {
+            "identified": 8,
+            "side_logloss": -0.1970922175342657,
+            "side_mse": 0.060857837768079424
+          }
+        },
+        "failed_identifications": [
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63100
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63100
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63101
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63101
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63104
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63104
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63105
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63105
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63106
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63106
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63108
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63108
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5000000000000001,
+            "seed": 63112
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5000000000000001,
+            "seed": 63112
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.05151991599047283,
+            "seed": 63113
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63114
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63114
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63115
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63115
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63116
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63116
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63117
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63117
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63118
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63118
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63119
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63119
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63122
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63122
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63123
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63123
+          }
+        ],
+        "probe_histogram": {
+          "8": 48
+        },
+        "view_histogram": {
+          "0": 11904,
+          "1": 208,
+          "2": 176
+        }
+      }
+    },
+    "overlap": {
+      "adaptive_class": {
+        "by_world": {
+          "separated": {
+            "identified": 24,
+            "side_logloss": -0.014167904024736853,
+            "side_mse": 0.10410304909565549
+          },
+          "single": {
+            "identified": 24,
+            "side_logloss": -0.26898459777450057,
+            "side_mse": 0.04032404419445179
+          }
+        },
+        "failed_identifications": [],
+        "probe_histogram": {
+          "1": 35,
+          "2": 9,
+          "3": 4
+        },
+        "view_histogram": {
+          "0": 12223,
+          "1": 65
+        }
+      },
+      "adaptive_joint": {
+        "by_world": {
+          "separated": {
+            "identified": 24,
+            "side_logloss": -0.2689812533281147,
+            "side_mse": 0.040323547745224425
+          },
+          "single": {
+            "identified": 24,
+            "side_logloss": -0.26898666555646467,
+            "side_mse": 0.04032381515062958
+          }
+        },
+        "failed_identifications": [],
+        "probe_histogram": {
+          "2": 33,
+          "3": 14,
+          "4": 1
+        },
+        "view_histogram": {
+          "0": 12176,
+          "1": 112
+        }
+      },
+      "alternating_all": {
+        "by_world": {
+          "separated": {
+            "identified": 24,
+            "side_logloss": -0.26899042334270135,
+            "side_mse": 0.04032395405534467
+          },
+          "single": {
+            "identified": 24,
+            "side_logloss": -0.2689904233427013,
+            "side_mse": 0.04032395405534467
+          }
+        },
+        "failed_identifications": [],
+        "probe_histogram": {
+          "256": 48
+        },
+        "view_histogram": {
+          "1": 6144,
+          "2": 6144
+        }
+      },
+      "base_only": {
+        "by_world": {
+          "separated": {
+            "identified": 0,
+            "side_logloss": 0.02613890034284495,
+            "side_mse": 0.10843108367232855
+          },
+          "single": {
+            "identified": 0,
+            "side_logloss": 0.04820798770533688,
+            "side_mse": 0.13159074592523176
+          }
+        },
+        "failed_identifications": [
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63000
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63000
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63001
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63001
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63002
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63002
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63003
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63003
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63004
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63004
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63005
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63005
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63006
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63006
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63007
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63007
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63008
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63008
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63009
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63009
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63010
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63010
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63011
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63011
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63012
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63012
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63013
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63013
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63014
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63014
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63015
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63015
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63016
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63016
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63017
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63017
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63018
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63018
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63019
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63019
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63020
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63020
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63021
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63021
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63022
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63022
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63023
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63023
+          }
+        ],
+        "probe_histogram": {
+          "0": 48
+        },
+        "view_histogram": {
+          "0": 12288
+        }
+      },
+      "fixed_eight": {
+        "by_world": {
+          "separated": {
+            "identified": 24,
+            "side_logloss": -0.26899041298913573,
+            "side_mse": 0.0403239543223665
+          },
+          "single": {
+            "identified": 24,
+            "side_logloss": -0.2689904129893709,
+            "side_mse": 0.040323954322376454
+          }
+        },
+        "failed_identifications": [],
+        "probe_histogram": {
+          "8": 48
+        },
+        "view_histogram": {
+          "0": 11904,
+          "1": 192,
+          "2": 192
+        }
+      },
+      "random_eight": {
+        "by_world": {
+          "separated": {
+            "identified": 13,
+            "side_logloss": -0.21426673575801541,
+            "side_mse": 0.053117483063172426
+          },
+          "single": {
+            "identified": 13,
+            "side_logloss": -0.21368380561306974,
+            "side_mse": 0.054797374995600855
+          }
+        },
+        "failed_identifications": [
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63000
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63000
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5000000000000001,
+            "seed": 63002
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5000000000000001,
+            "seed": 63002
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63004
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63004
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63007
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63007
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63008
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63008
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63009
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63009
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63010
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63010
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63016
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63016
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63017
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63017
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.5,
+            "seed": 63019
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63019
+          },
+          {
+            "kind": "single",
+            "probability_separated": 0.49999999999999994,
+            "seed": 63020
+          },
+          {
+            "kind": "separated",
+            "probability_separated": 0.5,
+            "seed": 63020
+          }
+        ],
+        "probe_histogram": {
+          "8": 48
+        },
+        "view_histogram": {
+          "0": 11904,
+          "1": 202,
+          "2": 182
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "choices": 65536,
+  "gates": {
+    "hypothesis_added_value": true,
+    "integrity": true,
+    "native_gain": true,
+    "robustness": true,
+    "useful_in_supplied_tasks": true
+  },
+  "native_checkpoint_replays": 65536,
+  "passed": true,
+  "scope": "Independent models, joint-outcome utility and scoring; frozen native-engine replay.",
+  "trajectories": 1024,
+  "worlds": 128
+}

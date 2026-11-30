@@ -1,0 +1,18 @@
+{
+  "date": "2026-11-30",
+  "observer_seeds": [
+    52000,
+    52127
+  ],
+  "persistence_seeds": [
+    51000,
+    51127
+  ],
+  "protocol": "witness-pilot-1",
+  "sources": {
+    "audit_witness.py": "50b09cda0ba437450e80fe4fe19d0ce8c2d32634169ae8cd8d1679533326904a",
+    "run_witness.py": "8a1f0816d29a0860d5a2e143be4ebbf8720e89d52e60929db47ae2b4b499c221",
+    "test_witness.py": "4eecf865d60555129c8c7868bea5108d563b397cd845188f58d8107bff9f4318",
+    "witness_protocol.md": "5d98e19705dae0d377e98c2c5b9c7cc862ca764775e15826998d62a5c42ef333"
+  }
+}

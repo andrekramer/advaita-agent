@@ -1,0 +1,32 @@
+{
+  "fixed": {
+    "mean_fault_queries": 8,
+    "mean_max_posterior": 0.9999515335275417,
+    "mean_queries_below_1e_11_bits": 4.8125
+  },
+  "inspector": {
+    "mean_fault_queries": 4.5625,
+    "mean_max_posterior": 0.9989120663114073,
+    "mean_queries_below_1e_11_bits": 0
+  },
+  "inspector_spend": {
+    "mean_fault_queries": 59.90625,
+    "mean_max_posterior": 1.0,
+    "mean_queries_below_1e_11_bits": 43.84375
+  },
+  "native_uncertainty": {
+    "mean_fault_queries": 22.46875,
+    "mean_max_posterior": 0.6339246436506969,
+    "mean_queries_below_1e_11_bits": 28.125
+  },
+  "passive": {
+    "mean_fault_queries": 0,
+    "mean_max_posterior": 0.1111111111111111,
+    "mean_queries_below_1e_11_bits": 0
+  },
+  "random": {
+    "mean_fault_queries": 7.53125,
+    "mean_max_posterior": 0.9990415090395303,
+    "mean_queries_below_1e_11_bits": 7.53125
+  }
+}

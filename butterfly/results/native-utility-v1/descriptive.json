@@ -1,0 +1,42 @@
+{
+  "fixed": {
+    "mean_choice_seconds": 2.124160300809308e-05,
+    "mean_execution_seconds": 0.3862636552735239,
+    "mean_minimum_cell_count": 8
+  },
+  "inspector_spend": {
+    "mean_choice_seconds": 0.061566658712763456,
+    "mean_execution_seconds": 0.45385232030412226,
+    "mean_minimum_cell_count": 2.1328125
+  },
+  "native_uncertainty": {
+    "mean_choice_seconds": 0.0027678936103257,
+    "mean_execution_seconds": 0.3918012648846343,
+    "mean_minimum_cell_count": 0.015625
+  },
+  "random": {
+    "mean_choice_seconds": 2.39808005062514e-05,
+    "mean_execution_seconds": 0.3900947874362828,
+    "mean_minimum_cell_count": 4.28125
+  },
+  "utility_closed": {
+    "mean_choice_seconds": 0.00970431162386376,
+    "mean_execution_seconds": 0.39955779717820405,
+    "mean_minimum_cell_count": 3.171875
+  },
+  "utility_mixture": {
+    "mean_choice_seconds": 0.01003277632935351,
+    "mean_execution_seconds": 0.4029325455703656,
+    "mean_minimum_cell_count": 3.4609375
+  },
+  "utility_no_coverage": {
+    "mean_choice_seconds": 0.01011287627125057,
+    "mean_execution_seconds": 0.4023852128816543,
+    "mean_minimum_cell_count": 2.5859375
+  },
+  "utility_open": {
+    "mean_choice_seconds": 0.00974297103130084,
+    "mean_execution_seconds": 0.40231073868744716,
+    "mean_minimum_cell_count": 4.4296875
+  }
+}

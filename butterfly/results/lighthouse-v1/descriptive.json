@@ -1,0 +1,1249 @@
+{
+  "growth_retire": {
+    "amount": {
+      "acquisition_delays": [
+        {
+          "1471": 1,
+          "1535": 1,
+          "1727": 1,
+          "1855": 1,
+          "191": 1,
+          "1983": 1,
+          "2047": 1,
+          "255": 1,
+          "447": 1,
+          "703": 1,
+          "895": 2,
+          "unobserved": 12
+        },
+        {
+          "255": 1,
+          "383": 1,
+          "447": 1,
+          "511": 1,
+          "575": 1,
+          "unobserved": 19
+        },
+        {
+          "191": 1,
+          "383": 1,
+          "511": 2,
+          "63": 1,
+          "767": 2,
+          "959": 1,
+          "unobserved": 16
+        }
+      ],
+      "mean_additions": 1.75,
+      "mean_deletions": 0.041666666666666664,
+      "mean_replacements": 1.625,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "255": 1,
+        "383": 2,
+        "unobserved_or_not_applicable": 21
+      },
+      "retirement_eligible": 4
+    },
+    "fixed_four": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 6,
+          "191": 18
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3,
+      "mean_deletions": 1,
+      "mean_replacements": 0.7916666666666666,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 13,
+        "191": 11
+      },
+      "retirement_eligible": 24
+    },
+    "fixed_one": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "191": 14,
+          "255": 1,
+          "unobserved": 9
+        },
+        {
+          "191": 8,
+          "511": 1,
+          "575": 1,
+          "639": 4,
+          "831": 1,
+          "unobserved": 9
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 1.5416666666666667,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 7,
+        "63": 1,
+        "unobserved_or_not_applicable": 16
+      },
+      "retirement_eligible": 8
+    },
+    "ordinary": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 5,
+          "191": 19
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3,
+      "mean_deletions": 1,
+      "mean_replacements": 0.5416666666666666,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 13,
+        "191": 11
+      },
+      "retirement_eligible": 24
+    },
+    "shuffled": {
+      "acquisition_delays": [
+        {
+          "1535": 1,
+          "1983": 1,
+          "unobserved": 22
+        },
+        {
+          "255": 1,
+          "383": 1,
+          "511": 1,
+          "767": 2,
+          "831": 1,
+          "unobserved": 18
+        },
+        {
+          "255": 1,
+          "447": 3,
+          "575": 3,
+          "unobserved": 17
+        }
+      ],
+      "mean_additions": 2,
+      "mean_deletions": 0.16666666666666666,
+      "mean_replacements": 0.16666666666666666,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 6
+    },
+    "signed": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 5,
+          "191": 19
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3,
+      "mean_deletions": 1,
+      "mean_replacements": 0.5416666666666666,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 13,
+        "191": 11
+      },
+      "retirement_eligible": 24
+    },
+    "unsigned": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 24
+        },
+        {
+          "127": 21,
+          "191": 3
+        }
+      ],
+      "mean_additions": 3,
+      "mean_deletions": 0,
+      "mean_replacements": 0.041666666666666664,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 24
+    }
+  },
+  "occlusion": {
+    "amount": {
+      "acquisition_delays": [
+        {
+          "1471": 1,
+          "1535": 1,
+          "1727": 1,
+          "1855": 1,
+          "191": 1,
+          "1983": 1,
+          "2047": 1,
+          "255": 1,
+          "447": 1,
+          "703": 1,
+          "895": 2,
+          "unobserved": 12
+        },
+        {
+          "255": 1,
+          "383": 1,
+          "447": 1,
+          "511": 1,
+          "575": 1,
+          "unobserved": 19
+        },
+        {
+          "191": 1,
+          "383": 1,
+          "511": 2,
+          "63": 1,
+          "767": 2,
+          "959": 1,
+          "unobserved": 16
+        }
+      ],
+      "mean_additions": 1.9166666666666667,
+      "mean_deletions": 0.041666666666666664,
+      "mean_replacements": 1.2083333333333333,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "0": 4,
+        "unobserved_or_not_applicable": 20
+      },
+      "retained_at_return": 4,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 4
+    },
+    "fixed_four": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 6,
+          "191": 18
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3.375,
+      "mean_deletions": 0.375,
+      "mean_replacements": 1.0416666666666667,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "0": 11,
+        "127": 4,
+        "191": 9
+      },
+      "retained_at_return": 11,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 13,
+        "unobserved_or_not_applicable": 11
+      },
+      "retirement_eligible": 24
+    },
+    "fixed_one": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "191": 14,
+          "255": 1,
+          "unobserved": 9
+        },
+        {
+          "191": 8,
+          "511": 1,
+          "575": 1,
+          "639": 4,
+          "895": 1,
+          "unobserved": 9
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 2,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "191": 7,
+        "383": 1,
+        "unobserved_or_not_applicable": 16
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 7,
+        "63": 1,
+        "unobserved_or_not_applicable": 16
+      },
+      "retirement_eligible": 8
+    },
+    "ordinary": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 5,
+          "191": 19
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3.4166666666666665,
+      "mean_deletions": 0.4166666666666667,
+      "mean_replacements": 0.75,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "0": 11,
+        "127": 3,
+        "191": 10
+      },
+      "retained_at_return": 11,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 13,
+        "unobserved_or_not_applicable": 11
+      },
+      "retirement_eligible": 24
+    },
+    "shuffled": {
+      "acquisition_delays": [
+        {
+          "1535": 1,
+          "2047": 1,
+          "unobserved": 22
+        },
+        {
+          "1343": 1,
+          "1471": 1,
+          "255": 1,
+          "383": 1,
+          "511": 1,
+          "767": 2,
+          "831": 1,
+          "unobserved": 16
+        },
+        {
+          "255": 1,
+          "447": 3,
+          "575": 3,
+          "unobserved": 17
+        }
+      ],
+      "mean_additions": 2.0833333333333335,
+      "mean_deletions": 0.041666666666666664,
+      "mean_replacements": 0.25,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "0": 6,
+        "191": 1,
+        "319": 1,
+        "unobserved_or_not_applicable": 16
+      },
+      "retained_at_return": 6,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 6
+    },
+    "signed": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 5,
+          "191": 19
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3.4166666666666665,
+      "mean_deletions": 0.4166666666666667,
+      "mean_replacements": 0.75,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "0": 11,
+        "127": 3,
+        "191": 10
+      },
+      "retained_at_return": 11,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "127": 13,
+        "unobserved_or_not_applicable": 11
+      },
+      "retirement_eligible": 24
+    },
+    "unsigned": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 24
+        },
+        {
+          "127": 21,
+          "191": 3
+        }
+      ],
+      "mean_additions": 3,
+      "mean_deletions": 0,
+      "mean_replacements": 0.041666666666666664,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "0": 24
+      },
+      "retained_at_return": 24,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 24
+    }
+  },
+  "retime": {
+    "amount": {
+      "acquisition_delays": [
+        {
+          "1471": 1,
+          "1535": 1,
+          "191": 1,
+          "255": 1,
+          "447": 1,
+          "703": 1,
+          "895": 2,
+          "unobserved": 16
+        },
+        {
+          "255": 1,
+          "383": 1,
+          "447": 1,
+          "511": 1,
+          "575": 1,
+          "unobserved": 19
+        },
+        {
+          "191": 1,
+          "383": 1,
+          "511": 2,
+          "63": 1,
+          "767": 1,
+          "959": 1,
+          "unobserved": 17
+        }
+      ],
+      "mean_additions": 1.9583333333333333,
+      "mean_deletions": 0.08333333333333333,
+      "mean_replacements": 1.5833333333333333,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "191": 1,
+        "319": 1,
+        "383": 1,
+        "63": 1,
+        "unobserved_or_not_applicable": 20
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 4
+    },
+    "fixed_four": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 6,
+          "191": 18
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3.4166666666666665,
+      "mean_deletions": 0.4166666666666667,
+      "mean_replacements": 1.2916666666666667,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "127": 8,
+        "191": 16
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 24
+    },
+    "fixed_one": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "1087": 1,
+          "1151": 1,
+          "191": 14,
+          "255": 1,
+          "unobserved": 7
+        },
+        {
+          "191": 8,
+          "511": 1,
+          "575": 2,
+          "639": 3,
+          "unobserved": 10
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 1.7083333333333333,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "127": 1,
+        "191": 4,
+        "319": 1,
+        "unobserved_or_not_applicable": 18
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 8
+    },
+    "ordinary": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 5,
+          "191": 19
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3.5,
+      "mean_deletions": 0.5,
+      "mean_replacements": 0.9583333333333334,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "127": 8,
+        "191": 16
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 24
+    },
+    "shuffled": {
+      "acquisition_delays": [
+        {
+          "1535": 1,
+          "unobserved": 23
+        },
+        {
+          "1215": 1,
+          "1343": 1,
+          "255": 1,
+          "383": 1,
+          "511": 1,
+          "767": 2,
+          "831": 1,
+          "unobserved": 16
+        },
+        {
+          "255": 1,
+          "447": 3,
+          "575": 3,
+          "unobserved": 17
+        }
+      ],
+      "mean_additions": 2.1666666666666665,
+      "mean_deletions": 0,
+      "mean_replacements": 0.20833333333333334,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "0": 1,
+        "unobserved_or_not_applicable": 23
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 6
+    },
+    "signed": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 5,
+          "191": 19
+        },
+        {
+          "127": 7,
+          "191": 17
+        }
+      ],
+      "mean_additions": 3.5,
+      "mean_deletions": 0.5,
+      "mean_replacements": 0.9583333333333334,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "127": 8,
+        "191": 16
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 24
+    },
+    "unsigned": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        },
+        {
+          "127": 24
+        },
+        {
+          "127": 21,
+          "191": 3
+        }
+      ],
+      "mean_additions": 4,
+      "mean_deletions": 0,
+      "mean_replacements": 0.041666666666666664,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 24
+    }
+  },
+  "stable": {
+    "amount": {
+      "acquisition_delays": [
+        {
+          "1023": 1,
+          "1151": 1,
+          "1407": 1,
+          "1535": 1,
+          "1727": 1,
+          "1855": 1,
+          "191": 1,
+          "1919": 1,
+          "2047": 1,
+          "255": 1,
+          "447": 1,
+          "703": 1,
+          "895": 2,
+          "unobserved": 10
+        }
+      ],
+      "mean_additions": 0.7083333333333334,
+      "mean_deletions": 0,
+      "mean_replacements": 0.08333333333333333,
+      "nonmatching_terminal_seeds": [
+        61004,
+        61006,
+        61007,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61017,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 0
+    },
+    "fixed_four": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 0,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 0
+    },
+    "fixed_one": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 0,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 0
+    },
+    "ordinary": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 0,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 0
+    },
+    "shuffled": {
+      "acquisition_delays": [
+        {
+          "unobserved": 24
+        }
+      ],
+      "mean_additions": 0.041666666666666664,
+      "mean_deletions": 0,
+      "mean_replacements": 0,
+      "nonmatching_terminal_seeds": [
+        61000,
+        61001,
+        61002,
+        61003,
+        61004,
+        61005,
+        61006,
+        61007,
+        61008,
+        61009,
+        61010,
+        61011,
+        61012,
+        61013,
+        61014,
+        61015,
+        61016,
+        61017,
+        61018,
+        61019,
+        61020,
+        61021,
+        61022,
+        61023
+      ],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 0
+    },
+    "signed": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 0,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 0
+    },
+    "unsigned": {
+      "acquisition_delays": [
+        {
+          "191": 24
+        }
+      ],
+      "mean_additions": 1,
+      "mean_deletions": 0,
+      "mean_replacements": 0,
+      "nonmatching_terminal_seeds": [],
+      "reacquisition_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retained_at_return": 0,
+      "retiming_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_delay": {
+        "unobserved_or_not_applicable": 24
+      },
+      "retirement_eligible": 0
+    }
+  }
+}

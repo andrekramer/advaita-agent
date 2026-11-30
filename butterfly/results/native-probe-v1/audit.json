@@ -1,0 +1,15 @@
+{
+  "choices": 36864,
+  "gates": {
+    "integrity": true,
+    "native_economy": false,
+    "native_superiority": false,
+    "robustness": false,
+    "useful_in_supplied_task": false
+  },
+  "native_checkpoint_replays": 36864,
+  "note": "Independent hypothesis/scoring reconstruction; native replay reuses frozen native engine.",
+  "passed": true,
+  "trajectories": 576,
+  "worlds": 96
+}

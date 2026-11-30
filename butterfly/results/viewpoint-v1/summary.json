@@ -1,0 +1,201 @@
+{
+  "all_gates": true,
+  "gain_of_joint_over": {
+    "disjoint": {
+      "adaptive_class": {
+        "lower": 0.28992795726058446,
+        "mean": 0.3122918773096369,
+        "upper": 0.33475531870695185
+      },
+      "alternating_all": {
+        "lower": -1.9798309781793078e-05,
+        "mean": -1.0979939757274395e-05,
+        "upper": -3.4817001003153067e-06
+      },
+      "base_only": {
+        "lower": 0.28992795726058446,
+        "mean": 0.3122918773096369,
+        "upper": 0.33475531870695185
+      },
+      "fixed_eight": {
+        "lower": -1.980099096790822e-05,
+        "mean": -1.0978512723205935e-05,
+        "upper": -3.4867326898155304e-06
+      },
+      "random_eight": {
+        "lower": 0.050302388174480295,
+        "mean": 0.07847986924808444,
+        "upper": 0.10925772681098576
+      }
+    },
+    "overlap": {
+      "adaptive_class": {
+        "lower": 0.10653090584543538,
+        "mean": 0.12740770854267097,
+        "upper": 0.14488974375008684
+      },
+      "alternating_all": {
+        "lower": -2.414840375122562e-05,
+        "mean": -6.463900411646818e-06,
+        "upper": 1.8525378162720606e-05
+      },
+      "base_only": {
+        "lower": 0.275891554281399,
+        "mean": 0.3061574034663806,
+        "upper": 0.3365183177378221
+      },
+      "fixed_eight": {
+        "lower": -2.413806149322249e-05,
+        "mean": -6.453546963606366e-06,
+        "upper": 1.8546048514725872e-05
+      },
+      "random_eight": {
+        "lower": 0.02857809475598918,
+        "mean": 0.055008688756747096,
+        "upper": 0.08277449293063381
+      }
+    }
+  },
+  "gates": {
+    "acquisition": true,
+    "identification": true,
+    "myopic_limit": true,
+    "observation_identity": true,
+    "predictive_gain": true,
+    "probe_economy": true
+  },
+  "strata": {
+    "disjoint": {
+      "arms": {
+        "adaptive_class": {
+          "base_logloss": -0.2822395303336897,
+          "identified": 0,
+          "online_logloss": -0.29149230853350677,
+          "probes": 0,
+          "side_logloss": 0.036056448033011675,
+          "side_mse": 0.12090697957527004,
+          "side_noiseless_mse": 0.08024088541666667,
+          "true_class_weight": 0.5
+        },
+        "adaptive_joint": {
+          "base_logloss": -0.28223953033368965,
+          "identified": 48,
+          "online_logloss": -0.28253922883011756,
+          "probes": 2.375,
+          "side_logloss": -0.27623542927662526,
+          "side_mse": 0.0399216161349354,
+          "side_noiseless_mse": 2.9130997579289734e-09,
+          "true_class_weight": 0.9999309143892758
+        },
+        "alternating_all": {
+          "base_logloss": -0.2822395303336897,
+          "identified": 48,
+          "online_logloss": -0.2646287275673994,
+          "probes": 256,
+          "side_logloss": -0.27624640921638255,
+          "side_mse": 0.03992159676330267,
+          "side_noiseless_mse": 1.9877874887195925e-240,
+          "true_class_weight": 1.0
+        },
+        "base_only": {
+          "base_logloss": -0.2822395303336897,
+          "identified": 0,
+          "online_logloss": -0.29149230853350677,
+          "probes": 0,
+          "side_logloss": 0.036056448033011675,
+          "side_mse": 0.12090697957527004,
+          "side_noiseless_mse": 0.08024088541666667,
+          "true_class_weight": 0.5
+        },
+        "fixed_eight": {
+          "base_logloss": -0.2822395303336897,
+          "identified": 48,
+          "online_logloss": -0.28224449529681606,
+          "probes": 8,
+          "side_logloss": -0.2762464077893485,
+          "side_mse": 0.039921596375606834,
+          "side_noiseless_mse": 1.1832470654111791e-14,
+          "true_class_weight": 0.9999999311292794
+        },
+        "random_eight": {
+          "base_logloss": -0.2822395303336897,
+          "identified": 17,
+          "online_logloss": -0.29398719418865865,
+          "probes": 8,
+          "side_logloss": -0.19775556002854083,
+          "side_mse": 0.06081739755418514,
+          "side_noiseless_mse": 0.02010840223677603,
+          "true_class_weight": 0.6857118061636226
+        }
+      },
+      "exact_acquisitions": 24,
+      "usable_acquisitions": 24
+    },
+    "overlap": {
+      "arms": {
+        "adaptive_class": {
+          "base_logloss": -0.2688661465703738,
+          "identified": 48,
+          "online_logloss": -0.2570733122663315,
+          "probes": 1.3541666666666667,
+          "side_logloss": -0.14157625089961873,
+          "side_mse": 0.07221354664505364,
+          "side_noiseless_mse": 0.032573147622777784,
+          "true_class_weight": 0.9999197884964919
+        },
+        "adaptive_joint": {
+          "base_logloss": -0.2688661465703738,
+          "identified": 48,
+          "online_logloss": -0.2559667162451412,
+          "probes": 2.3333333333333335,
+          "side_logloss": -0.2689839594422897,
+          "side_mse": 0.040323681447927,
+          "side_noiseless_mse": 4.0862842361239615e-09,
+          "true_class_weight": 0.9999053129391341
+        },
+        "alternating_all": {
+          "base_logloss": -0.2688661465703738,
+          "identified": 48,
+          "online_logloss": -0.26866035435100705,
+          "probes": 256,
+          "side_logloss": -0.26899042334270135,
+          "side_mse": 0.04032395405534467,
+          "side_noiseless_mse": 6.270615970216664e-216,
+          "true_class_weight": 1.0
+        },
+        "base_only": {
+          "base_logloss": -0.2688661465703738,
+          "identified": 0,
+          "online_logloss": -0.2634416967868077,
+          "probes": 0,
+          "side_logloss": 0.03717344402409092,
+          "side_mse": 0.12001091479878015,
+          "side_noiseless_mse": 0.08150227864583333,
+          "true_class_weight": 0.5
+        },
+        "fixed_eight": {
+          "base_logloss": -0.2688661465703738,
+          "identified": 48,
+          "online_logloss": -0.25272383245205027,
+          "probes": 8,
+          "side_logloss": -0.2689904129892533,
+          "side_mse": 0.04032395432237148,
+          "side_noiseless_mse": 1.2628873340530253e-14,
+          "true_class_weight": 0.9999999264613826
+        },
+        "random_eight": {
+          "base_logloss": -0.2688661465703738,
+          "identified": 26,
+          "online_logloss": -0.25796207974878854,
+          "probes": 8,
+          "side_logloss": -0.21397527068554256,
+          "side_mse": 0.05395742902938664,
+          "side_noiseless_mse": 0.01424337948421447,
+          "true_class_weight": 0.7699077293665915
+        }
+      },
+      "exact_acquisitions": 24,
+      "usable_acquisitions": 24
+    }
+  }
+}

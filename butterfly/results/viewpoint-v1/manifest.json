@@ -1,0 +1,35 @@
+{
+  "arms": [
+    "base_only",
+    "fixed_eight",
+    "random_eight",
+    "adaptive_joint",
+    "adaptive_class",
+    "alternating_all"
+  ],
+  "date": "2026-11-30",
+  "kinds": [
+    "single",
+    "separated",
+    "colocated"
+  ],
+  "protocol": "viewpoint-pilot-1",
+  "seeds": {
+    "disjoint": [
+      63100,
+      63123
+    ],
+    "overlap": [
+      63000,
+      63023
+    ]
+  },
+  "sources": {
+    "audit_lighthouse.py": "cb8ea8db772bc858b53623e396c33d1a23209b677c394a7596d150c9976d82fa",
+    "audit_viewpoint.py": "19e8484534883a35d921e10e28ffba47f466bb96d15cd4de5124df5109ced1a5",
+    "run_lighthouse.py": "d5e2f0f60400094b29bf5a685f48dbcdcff7d4545b9cdc776d5d65504ffece7c",
+    "run_viewpoint.py": "0a13b7db77e5cc29ead7940912bc04b448046e8bc38050844e4e4b27ab30ac81",
+    "test_viewpoint.py": "08e709710bf820e2af7555f16ed87dcbac92320468b2fdea3ec40074b0556710",
+    "viewpoint_protocol.md": "e3e9eaae1334b94f15a4fb15fcc3f0a2c445887d946a80852052bf6ae3606a75"
+  }
+}

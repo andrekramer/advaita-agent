@@ -1,0 +1,29 @@
+{
+  "arms": [
+    "signed",
+    "ordinary",
+    "unsigned",
+    "shuffled",
+    "amount",
+    "fixed_one",
+    "fixed_four"
+  ],
+  "date": "2026-11-30",
+  "histories": [
+    "growth_retire",
+    "retime",
+    "occlusion",
+    "stable"
+  ],
+  "protocol": "lighthouse-pilot-1",
+  "seeds": [
+    61000,
+    61023
+  ],
+  "sources": {
+    "audit_lighthouse.py": "cb8ea8db772bc858b53623e396c33d1a23209b677c394a7596d150c9976d82fa",
+    "lighthouse_protocol.md": "a6ca5dd8e50dab8d61d543817205c6ff0be3b2ae274d9b4994b10900b1def5d0",
+    "run_lighthouse.py": "d5e2f0f60400094b29bf5a685f48dbcdcff7d4545b9cdc776d5d65504ffece7c",
+    "test_lighthouse.py": "523c4c151cca370a0bb41c73ad8c01b1486555026f075b6c5ef798e8d31f44e5"
+  }
+}
