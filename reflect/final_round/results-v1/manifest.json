@@ -1,0 +1,53 @@
+{
+  "protocol": {
+    "version": 1,
+    "date": "2026-12-02",
+    "seed": 20261203,
+    "episodes": 1000,
+    "steps": 100,
+    "hazard_each_cause": 0.01,
+    "probe_cost": 0.25,
+    "policies": [
+      "adaptive",
+      "adaptive_recheck",
+      "future_value"
+    ],
+    "recheck_gap": 10,
+    "planning_horizon": 10,
+    "grid_subdivisions": 200,
+    "planner": "Finite-horizon Bellman recursion on the three-state belief simplex, with linear interpolation on a triangular grid of spacing 1/200. Recede with horizon min(10, remaining decisions). Both future actions remain available. No scoring-target feedback.",
+    "bellman": "V_0(b)=0; V_h(b)=H2(0.8-0.6*b_W)+min_a[c(a)+sum_y P(y|b,a)*V_(h-1)(T(update(b,a,y)))]. b is the prior AFTER the current transition. Ordinary wins numerical ties within 1e-12.",
+    "cost_semantics": "Future-value policy minimizes expected cumulative physical-bit log loss plus 0.25 per probe, measured in bits. This is a new declared utility, unlike the original policy's hidden-cause information penalty. Also report loss and probes separately for all policies.",
+    "recheck": "Original adaptive choice, plus a forced calibration whenever current step minus last calibration step >= 10. Last calibration starts at zero. Every calibration resets that clock.",
+    "main_metrics": [
+      "cumulative_held_out_log_loss",
+      "cumulative_expected_physical_log_loss",
+      "probe_count",
+      "held_out_loss_plus_probe_charge",
+      "expected_loss_plus_probe_charge",
+      "confident_wrong_cause_steps",
+      "final_cause_accuracy"
+    ],
+    "wrong_cause": "After a change, posterior of the opposite W/S cause >=0.9. Before change, max(P(W),P(S))>=0.9. P(U) after change is not counted as confident wrong cause.",
+    "paired_recovery": "For every episode, select the first baseline-adaptive post-observation posterior with >=0.9 on the wrong W/S cause AFTER a change, and at least 20 remaining steps. Fork all three policies from the identical posterior, absolute step, and last calibration step. Evaluate the next 20 existing world steps. Do not disclose trigger or truth to the policies. No altered observations or new seeds.",
+    "recovery": "Posterior on the true cause >=0.9 for three consecutive post-observation steps within the 20-step diagnostic. Record completion latency, or capped latency 21 if not recovered; also final true-cause probability and accuracy. Conditional recovery is explicitly a baseline-selected subset, separate from all-episode metrics.",
+    "randomness": "Reuse immutable v1 counter-based environment with the fresh seed 20261203. Pair latent schedules, potential action observations, and independent held-out source draws across policies.",
+    "trace_selection": "Lowest numbered episode triggering the paired recovery diagnostic; save all three complete diagnostic traces whether they succeed or fail. If no trigger occurs, report that and do not manufacture one.",
+    "intervals": "Paired differences versus adaptive; mean +/- 1.96 sample standard error across episodes. Descriptive 95% normal intervals without multiplicity adjustment. Recovery comparisons use paired diagnostic episodes.",
+    "budget": "Exactly one fresh batch of 1000 x 100 x 3 decisions, plus at most 1000 x 20 x 3 diagnostic decisions. No tuning or new conditions after results. Deterministic fixtures and source/artifact audits do not add experimental episodes.",
+    "scope": "Final experiment of the round. Approximate finite-horizon planning, known fixed observation laws and hazard, absorbing causes. No claim of global optimality or guaranteed recovery. Report unfavorable and inconclusive results."
+  },
+  "sources": {
+    "reflect/final_round/audit.py": "d163572855c7457f69b8ef457bd31d1d6db1bcc92871adc1e8eccbc1d1df7f30",
+    "reflect/final_round/metrics.py": "c3a791c1de1e10a27bd7e0ec63a2ea5abc3362b22643d975aee72ed8b4707972",
+    "reflect/final_round/model.py": "931a544e8a066c87759946f30b443aa80da99a9fa573b5cdce20618a1f114ba4",
+    "reflect/final_round/report.py": "84bc0caf111643fcbb421fa92529ee5807962bf5199b63bd543f90796bbf2922",
+    "reflect/final_round/run.py": "b6447859d37d284f6e3310b9e2da85b092739e087e3dff1e2e063311466c781c",
+    "reflect/final_round/test_final.py": "753e43a588c4a9a9d5e4e3fbff574cd9d027d9164677628f1903d85041a2f203",
+    "reflect/final_round/protocol.json": "a9953bb96c1837c54d89efe5aeb5e7e379fa7913cce1f3d8e0410ec409b94825",
+    "reflect/learner.py": "17ef0eca233fab93319cc74741fc8b248ab50e4b33164692fc69d22f43d51cf9",
+    "reflect/environment.py": "3a82495d22bc8fd986916f9e0aa9707422b5bd2abc4131cd5f19c874334e0a69"
+  },
+  "git_head": "a868c6675893681dab02aea88ce9dc317883a66c",
+  "previous_round_completion_sha256": "082f805a628c78fd06565eb04278ca0645d9bcb81da478d73103b7a409e62c89"
+}

@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "date": "2026-12-02",
+  "seed": 20261202,
+  "episodes": 1000,
+  "steps": 100,
+  "announced_steps": 20,
+  "calibration_cost_bits": 0.25,
+  "hazard_each_cause": 0.01,
+  "policies": ["ordinary", "periodic", "adaptive", "hazard_only"],
+  "periodic_steps": "10,20,...,100 (one based)",
+  "hazard_only": "Action selector propagates the initial U belief using the hazard only, without observations. Its separate prediction filter receives all chosen observations.",
+  "timing": "Transition first; propagate filter; forecast held-out current-state physical bit; choose action without held-out data; observe chosen sensor bit; condition once.",
+  "checkpoint": "Post-observation posterior at change_step + 10, if <= 100; W/S tie within 1e-12 gets half credit. Also score true three-state probability and P(U).",
+  "randomness": "BLAKE2b counter draws keyed by seed, episode, one-based step, stream. Independent transition, ordinary-source, ordinary-sensor, calibration-sensor, held-out-source streams; identical potential observations for every policy.",
+  "trace_selection": "Lowest numbered episode of each changed cause with ten steps of follow-up, selected without looking at policy results. Save full traces for all episodes.",
+  "uncertainty": "Paired episode differences, mean +/- 1.96 sample standard error; descriptive 95% normal intervals, no multiplicity correction.",
+  "interpretation": "Exploratory policy comparison without a superiority pass threshold. Exact checks must pass. Report prediction loss and probe cost separately; the policy optimizes one-step hidden-state information, not cumulative prediction loss.",
+  "budget": "One fixed batch; no tuning, seed selection or automatic expansion. Reproduction allowed only with unchanged protocol."
+}

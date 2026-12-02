@@ -1,0 +1,46 @@
+Reflective learner: fixed experiment
+
+Seed 20261202; 1000 episodes x 100 steps per policy.
+All five announced-change acceptance checks passed.
+Maximum coordinate discrepancy: 1.44e-15.
+Announced change: exactly one probe; expected cause accuracy 90% versus passive 50%.
+
+Policy        loss(bits/bit)  probes/episode  before  after  cause accuracy(tau+10)  P(U) at checkpoint  state loss
+ordinary      0.897386          0.000       0.000  0.000  0.5000                  0.1224             1.3037
+periodic      0.779968         10.000       3.913  6.087  0.9091                  0.1245             0.7695
+adaptive      0.790701          2.189       0.562  1.627  0.9008                  0.1113             0.6680
+hazard_only   0.821388         64.000       17.640  46.360  0.7662                  0.2026             0.9926
+
+Adaptive minus control, paired descriptive 95% intervals (episode is the sampling unit):
+  ordinary     log_loss          : -0.106685 [-0.116379, -0.096991] n=1000
+  ordinary     expected_log_loss : -0.104037 [-0.113138, -0.094935] n=1000
+  ordinary     calibrations      : +2.189000 [+2.108785, +2.269215] n=1000
+  ordinary     cause_accuracy    : +0.400826 [+0.381709, +0.419944] n=847
+  periodic     log_loss          : +0.010733 [+0.002094, +0.019372] n=1000
+  periodic     expected_log_loss : +0.011466 [+0.002954, +0.019978] n=1000
+  periodic     calibrations      : -7.811000 [-7.891215, -7.730785] n=1000
+  periodic     cause_accuracy    : -0.008264 [-0.034506, +0.017977] n=847
+  hazard_only  log_loss          : -0.030687 [-0.040101, -0.021273] n=1000
+  hazard_only  expected_log_loss : -0.030550 [-0.039741, -0.021358] n=1000
+  hazard_only  calibrations      : -61.811000 [-61.891215, -61.730785] n=1000
+  hazard_only  cause_accuracy    : +0.134593 [+0.109424, +0.159761] n=847
+
+World counts: {'U': 133, 'W': 421, 'S': 446}; trace selection: {'S': {'episode': 1, 'change_step': 31}, 'W': {'episode': 2, 'change_step': 79}}.
+Adaptive and hazard-only actions differ at 64099/100000 decisions, in 1000/1000 episodes.
+Probe charge is 0.25 bits per probe. It is an information-utility penalty; do not add it to mean per-bit prediction loss.
+Before-change probe counts include all probes in unchanged episodes; the change step is counted as after change.
+Cause accuracy compares W with S, using half credit for ties; P(U) and full-state loss expose failure to detect a change.
+The paired intervals are descriptive normal intervals without multiplicity correction.
+
+Interpretation:
+Algebra establishes observational indistinguishability, the reference's information, and coordinate equivalence.
+The benchmark measures the supplied policy's prediction/cost trade-off in a correctly specified three-state world.
+The hazard-only control isolates observation-dependent timing against a selector that never conditions on observations.
+Different probe budgets prevent attribution of performance differences solely to timing.
+No model structure, sensor likelihood, reference reliability or hazard is learned; these are supplied.
+No quantum advantage, full R-rule derivation, or physical realization is tested.
+
+Reproduce from repository root (choose a new output directory):
+python3 -B -m unittest discover -s reflect -p 'test_reflect.py' -v
+python3 -B reflect/run_experiment.py --out /tmp/reflect-reproduction
+python3 -B reflect/audit.py /tmp/reflect-reproduction

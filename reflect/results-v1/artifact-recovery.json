@@ -1,0 +1,24 @@
+{
+  "reason": "Initial world log was empty; cause undetermined. Same source, protocol and seed reproduced the full run with a valid world log.",
+  "procedure": "Verified identical metrics, summaries, exact checks, selected traces, report, manifest and every uncompressed full trace byte; independent replay of reproduction passed. Restored only the world log from the reproduction.",
+  "benchmark_settings_changed": false,
+  "additional_seeds_used": false,
+  "matched_artifacts": {
+    "episode-metrics.csv": "6db71fe6367fcf50be2e844a187c9ca299e51ff620ac0b3fc2ed2b327e0615e2",
+    "summary.json": "29f83dc81aec50185fc7cc92fb4820107eb73807b43a4c93fcc9a3a042234a77",
+    "exact-checks.json": "ae074a09dd406101a96e148df6c5c374208ce40c4048bf5a522298697fed14bd",
+    "trace-W.csv": "d2aec089f98f6f5e64529b66035b5b9b26becdf3c186ccb2f183731b16c3c23e",
+    "trace-S.csv": "d856d473e18327530f1d08cd99f2e2b86b1c847ba79e25888bfb6424743cdc4c",
+    "manifest.json": "c649fe5a26454889090421797479d2152bcf259e1dd3835692c98837d6c6671b",
+    "report.txt": "8275589314af37982a8d54baa3494d88462e470430eaee2ab4278c5c8355b908"
+  },
+  "full_trace_uncompressed_sha256": "19ef03a56c102df5398951df740dbd8421b6a47c32a35deea1219913135cd34a",
+  "restored_world_sha256": "0a13359f4784eb874dbe581a25b824b4c4917b141e6d0b0f84f64c4a7b925f03",
+  "reproduction_audit": {
+    "status": "pass",
+    "world_steps": 100000,
+    "decisions_replayed": 400000,
+    "episode_metrics_checked": 4000,
+    "checks": "source/artifact hashes; counter RNG and world transitions; prior timing; alternative MI identity; actions; forecasts; chosen observations; posterior updates; held-out scoring; metrics; paired intervals; trace selection"
+  }
+}

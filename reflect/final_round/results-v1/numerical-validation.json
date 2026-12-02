@@ -1,0 +1,11 @@
+{
+  "beliefs": 69,
+  "horizons": [
+    1,
+    4,
+    10
+  ],
+  "max_action_value_difference": 0.0009114395069289571,
+  "grid_200_vs_400_choice_differences": 0,
+  "tolerance": 0.005
+}

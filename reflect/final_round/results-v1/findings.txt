@@ -1,0 +1,114 @@
+Which way to turn — final experiment and round conclusion
+2 December 2026
+
+The future-value policy improved the overall prediction/cost trade-off, while
+occasional compulsory rechecking was more successful at repairing the selected
+confident mistakes. These are different achievements. The final experiment
+does not establish that better planning by itself makes confidence corrigible.
+
+Overall comparison
+
+On 1,000 fresh paired episodes, the original adaptive policy used 2.257 probes
+per episode and had physical-bit log loss 0.786180 bits/bit. The future-value
+policy used 2.345 probes and reduced loss to 0.766759. Its cumulative prediction
+loss plus the declared probe charge improved by 1.920160 bits per 100-step
+episode; the paired descriptive 95% interval for its difference from the
+original was [-2.791305, -1.049014] bits. Probe expenditure was nearly unchanged.
+
+Adding a maximum ten-step gap between probes gave the lowest prediction loss,
+0.764165 bits/bit, and used 10.890 probes per episode. Its charged-loss
+difference from the original was -0.043318 bits, with interval
+[-0.788291, +0.701655]. Thus, under the declared charge, this run does not
+establish an overall utility advantage for compulsory rechecking.
+
+The planner uses an approximate ten-decision Bellman calculation, minimizing
+expected physical-bit log loss plus 0.25 per probe. The original policy values
+immediate information about the hidden cause. Both the target of valuation
+and the horizon therefore differ. This comparison evaluates the future-value
+policy as a whole; it cannot isolate an effect of longer planning from an
+effect of changing the objective. Its horizon and cost are supplied design
+choices, not learned goals.
+
+Recovery from the same confident mistakes
+
+Ten episodes met the fixed diagnostic criterion: the original policy placed
+at least 90% probability on the wrong cause after a real change, with at
+least 20 steps remaining. There were five cases per cause. The earliest
+eligible snapshot in each episode initialized all three policies with the
+same posterior, absolute step, calibration clock, and subsequent world.
+Neither the trigger nor the truth was supplied to any policy.
+
+Recovery required at least 90% probability on the true cause for three
+consecutive observations within the next 20 steps:
+
+  Original adaptive:      0 of 10 recovered; 0 diagnostic probes on average.
+  Adaptive + rechecking:  7 of 10 recovered; 3.1 probes on average.
+  Future-value planning:  3 of 10 recovered; 1.0 probe on average.
+
+All ten rechecking continuations ended with the correct cause more likely
+than its alternative, although only seven met the stricter sustained-confidence
+criterion. Only three future-value continuations did so. The original policy
+remained wrong in all ten. These are raw counts in a small baseline-selected
+subset; they are not established general recovery probabilities. The reported
+normal intervals are descriptive and particularly limited for small samples
+and boundary proportions such as 0/10 or 10/10.
+
+Across all episodes, the future-value policy did not reduce time spent at
+>=90% confidence in an incorrect cause: 0.656 steps per episode versus 0.653
+for the original. Its overall prediction benefit therefore does not demonstrate
+reliable repair of confident error.
+
+A concrete example
+
+The first eligible episode was selected by episode number, before examining
+which follow-up worked. At step 59 of episode 87, the learner assigned 98.18%
+probability to a source reversal, although the sensor had inverted. Both the
+original policy and the planner declined to check for the next 20 steps.
+
+The rechecking policy forced a reference probe at step 69. Its zero result
+raised belief in sensor inversion from about 1.56% to 12.49%. That was enough
+uncertainty for the original information-gain rule to request another probe.
+Two further zero readings raised belief in sensor inversion to 56.22%, then
+92.04%. A scheduled check restarted a useful chain of evidence-dependent checks.
+
+This example explains why planning can still fail: the planner values future
+observations through its current beliefs. If it assigns very little probability
+to the true explanation, correcting that explanation may appear too unlikely
+to justify a probe within its horizon. Compulsory rechecking supplies an
+opportunity to reopen the question even when that valuation says to stop.
+
+What this round establishes
+
+The first experiment showed that a reference intervention resolves an ambiguity
+that ordinary observation cannot resolve. It also checked the exact equivalence
+of Bayesian, square-root, and angular representations. The final experiment
+shows that valuing future prediction can improve this constructed learner's
+use of observations, while retaining opportunities to check matters separately
+for recovery from confident error.
+
+The connection to the R-rule is now operational: the learner has a supplied
+reason to seek evidence, evidence that can distinguish proposed directions,
+and a rule translating that evidence into a turn. It has not learned those
+reasons or the space of explanations. No advantage of rotor coordinates,
+quantum mechanism, full R-rule derivation, or physical realization is claimed.
+
+Verification and stopping point
+
+The seed was fixed at 20261203, and all 1,000 episodes were retained. Six
+synthetic contract tests passed. An independent implementation audited the
+world, Bellman calculation, all 300,600 decisions, 3,000 main summaries,
+30 recovery summaries, snapshot selection, and paired intervals. The original
+round's completion record and source dependencies remained unchanged.
+
+Refining the planning grid from 200 to 400 subdivisions would change 2 of
+100,200 recorded planning decisions. This is a local numerical sensitivity
+check, not a second experimental policy run. No parameters or seeds were
+changed after observing results.
+
+The planned round is complete. Longer horizons, matched-objective controls,
+and alternative ways to preserve opportunities for correction remain open
+questions for a separately specified round; none was run here.
+
+See report.txt for the numerical tables, intervals, trace excerpts, validation
+details and reproduction commands. summary.json and the CSV/JSONL artifacts
+contain the machine-readable results.

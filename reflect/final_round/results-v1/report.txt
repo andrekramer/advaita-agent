@@ -1,0 +1,117 @@
+Reflective learner: final experiment of the round
+2 December 2026
+
+Question: can continued checking or valuing future prediction recover a confidently wrong explanation?
+
+Frozen seed 20261203. Three policies on 1,000 paired episodes of 100 steps.
+The source and sensor laws, hazard, and simulator are unchanged from the first experiment.
+All original experiment files and results are preserved.
+
+Policies:
+  adaptive: original one-step information gain minus 0.25 per probe.
+  adaptive_recheck: original policy plus a probe after ten steps without calibration.
+  future_value: ten-decision receding-horizon planner minimizing expected cumulative
+    physical-bit log loss plus 0.25 per probe. It considers both actions at every future
+    step. Belief-grid interpolation has spacing 1/200; this is approximate planning.
+
+The planner's charge defines a new predictive utility. The original adaptive rule still
+uses its original hidden-cause information objective. Prediction loss, probe use and the
+new charged objective are all reported separately; the objectives are not interchangeable.
+
+ALL EPISODES
+
+Policy             loss/bit   expected loss/bit  probes  charged loss/episode  wrong-cause steps  final cause accuracy
+adaptive           0.786180    0.787064            2.257   79.1823                0.653            0.9406
+adaptive_recheck   0.764165    0.765606           10.890   79.1390                0.334            0.9909
+future_value       0.766759    0.768375            2.345   77.2621                0.656            0.9697
+
+World counts: {'U': 125, 'W': 420, 'S': 455}.
+Wrong-cause steps mean posterior >=0.9 on the incorrect W/S cause after a change,
+or on either W/S cause while unchanged. Confidence in U after a change is excluded.
+Final cause accuracy compares W with S in changed episodes; ties receive half credit.
+
+PAIRED RECOVERY DIAGNOSTIC
+
+Eligible snapshots: 10; by cause: {'W': 5, 'S': 5}.
+Every eligible baseline episode contributes its first wrong-cause confidence >=0.9
+after a change, provided at least 20 steps remain. Each policy starts from that same
+posterior, step, and calibration clock. Truth and the selection reason are never inputs.
+Recovery requires true-cause posterior >=0.9 for three consecutive steps within 20.
+This is a baseline-selected conditional diagnostic, not a population-wide recovery rate.
+
+Policy             recovered  capped latency  probes  loss/bit   charged loss  final true probability  final accuracy
+adaptive           0.0000      21.000         0.000  1.798135   35.9627      0.0353                  0.0000
+adaptive_recheck   0.7000      15.100         3.100  1.351069   27.7964      0.9070                  1.0000
+future_value       0.3000      16.300         1.000  1.538456   31.0191      0.3039                  0.3000
+
+Latency is the step completing the three-step confidence streak; non-recovery is capped at 21.
+A lower mean capped latency can reflect more recoveries as well as faster recovery.
+
+PAIRED DIFFERENCES VERSUS ORIGINAL ADAPTIVE
+
+Each interval is a descriptive mean +/-1.96 sample SE across paired episodes.
+No multiplicity correction or equivalence claim is made. Loss is cumulative bits per episode.
+
+MAIN
+  adaptive_recheck   cumulative_loss          -2.201568 [-2.947978, -1.455158] n=1000
+  adaptive_recheck   probes                   +8.633000 [+8.552234, +8.713766] n=1000
+  adaptive_recheck   charged_loss             -0.043318 [-0.788291, +0.701655] n=1000
+  adaptive_recheck   expected_charged_loss    +0.012439 [-0.705447, +0.730326] n=1000
+  adaptive_recheck   wrong_cause_steps        -0.319000 [-0.682979, +0.044979] n=1000
+  future_value       cumulative_loss          -1.942160 [-2.817994, -1.066326] n=1000
+  future_value       probes                   +0.088000 [-0.006296, +0.182296] n=1000
+  future_value       charged_loss             -1.920160 [-2.791305, -1.049014] n=1000
+  future_value       expected_charged_loss    -1.846969 [-2.671819, -1.022119] n=1000
+  future_value       wrong_cause_steps        +0.003000 [-0.451969, +0.457969] n=1000
+
+RECOVERY
+  adaptive_recheck   cumulative_loss          -8.941311 [-12.129569, -5.753053] n=10
+  adaptive_recheck   probes                   +3.100000 [+2.748169, +3.451831] n=10
+  adaptive_recheck   charged_loss             -8.166311 [-11.292681, -5.039941] n=10
+  adaptive_recheck   expected_charged_loss    -8.797013 [-11.134465, -6.459562] n=10
+  adaptive_recheck   wrong_cause_steps        -12.100000 [-13.248455, -10.951545] n=10
+  adaptive_recheck   recovered                +0.700000 [+0.400605, +0.999395] n=10
+  adaptive_recheck   recovery_latency_capped  -5.900000 [-8.647886, -3.152114] n=10
+  future_value       cumulative_loss          -5.193570 [-11.273995, +0.886855] n=10
+  future_value       probes                   +1.000000 [+0.123461, +1.876539] n=10
+  future_value       charged_loss             -4.943570 [-10.828998, +0.941858] n=10
+  future_value       expected_charged_loss    -5.079494 [-10.751083, +0.592095] n=10
+  future_value       wrong_cause_steps        -6.000000 [-11.987899, -0.012101] n=10
+  future_value       recovered                +0.300000 [+0.000605, +0.599395] n=10
+  future_value       recovery_latency_capped  -4.700000 [-9.393553, -0.006447] n=10
+
+FIRST ELIGIBLE RECOVERY TRACE
+
+Episode 87, cause S, snapshot after step 59.
+Starting belief (U,W,S): [0.0026567795624448214, 0.9818175383775318, 0.015525682060023322]; last calibration step 59.
+Selection is by episode order, independent of which follow-up succeeds. Full 20-step CSV traces are supplied.
+The following lines show every calibration and each policy's final posterior:
+  adaptive           step 79  ordinary    y=1 P(true)=0.0156 prior forecast=0.2094; information below cost
+  adaptive_recheck   step 69  calibration y=0 P(true)=0.1249 prior forecast=0.2094; maximum probe gap
+  adaptive_recheck   step 70  calibration y=0 P(true)=0.5622 prior forecast=0.2749; immediate information
+  adaptive_recheck   step 71  calibration y=0 P(true)=0.9204 prior forecast=0.5373; immediate information
+  adaptive_recheck   step 79  ordinary    y=1 P(true)=0.9204 prior forecast=0.7522; information below cost
+  future_value       step 79  ordinary    y=1 P(true)=0.0156 prior forecast=0.2094; ordinary has lower planned cost
+
+VALIDATION AND LIMITS
+
+Six deterministic tests verify interpolation, terminal costs, known-state values,
+small-horizon exhaustive planning, exact original-policy behavior, probe-clock timing,
+snapshot continuation, pending observations and the three-step recovery definition.
+Fixed synthetic 200/400-grid comparison: maximum action-value difference 0.00091144 bits;
+0 action differences across 69 beliefs and three horizons.
+Independent audit passed all 300600 decisions, 100000 world steps, all episode metrics and paired intervals.
+Grid refinement changed 2 of 100200 recorded planner choices;
+maximum action-value difference on encountered beliefs was 0.00453504 bits.
+The refinement is a numerical sensitivity check at recorded beliefs, not a rerun of an alternative policy.
+The results concern this fixed world and ten-step planning approximation. No policy is
+claimed globally optimal, and no finite-cost policy is guaranteed to repair every error.
+Hypotheses, reference reliability, likelihoods, hazard and goal remain supplied.
+No tuning, new seeds, or follow-on experimental conditions were added after seeing results.
+This concludes the planned experimental round.
+
+REPRODUCE from repository root (choose an unused output directory):
+
+python3 -B reflect/final_round/run.py --out /tmp/reflect-final-reproduction
+python3 -B reflect/final_round/audit.py /tmp/reflect-final-reproduction
+python3 -B reflect/final_round/report.py /tmp/reflect-final-reproduction

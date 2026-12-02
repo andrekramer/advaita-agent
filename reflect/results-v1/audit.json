@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "world_steps": 100000,
+  "decisions_replayed": 400000,
+  "episode_metrics_checked": 4000,
+  "checks": "source/artifact hashes; counter RNG and world transitions; prior timing; alternative MI identity; actions; forecasts; chosen observations; posterior updates; held-out scoring; metrics; paired intervals; trace selection"
+}

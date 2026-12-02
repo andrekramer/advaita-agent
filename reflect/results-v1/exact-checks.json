@@ -1,0 +1,495 @@
+{
+  "status": "pass",
+  "checks": 5,
+  "ordinary_transcripts_covered": 1048576,
+  "first_gain_bits": 0.5310044064107189,
+  "second_gain_bits": 0.2110814521389986,
+  "exact_cause_accuracy": 0.9,
+  "passive_and_negative_accuracy": 0.5,
+  "max_coordinate_error": 1.4432899320127035e-15,
+  "derivative_error": 6.200595592531499e-13,
+  "finite_turn": 0.46364760900080615,
+  "linear_turn": 0.5493061443340549,
+  "traces": [
+    {
+      "branch": 0,
+      "step": 1,
+      "action": "calibration",
+      "observed": 0,
+      "physical_forecast": 0.5,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 2,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 3,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 4,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 5,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 6,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 7,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 8,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 9,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 10,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 11,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 12,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 13,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 14,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 15,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 16,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 17,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 18,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 19,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 0,
+      "step": 20,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.7400000000000001,
+      "posterior": [
+        0.0,
+        0.09999999999999998,
+        0.9
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 1,
+      "action": "calibration",
+      "observed": 1,
+      "physical_forecast": 0.5,
+      "posterior": [
+        0.0,
+        0.9,
+        0.1
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 2,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 3,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 4,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 5,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 6,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 7,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 8,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 9,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 10,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 11,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 12,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 13,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 14,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 15,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 16,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 17,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 18,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 19,
+      "action": "ordinary",
+      "observed": 1,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    },
+    {
+      "branch": 1,
+      "step": 20,
+      "action": "ordinary",
+      "observed": 0,
+      "physical_forecast": 0.26,
+      "posterior": [
+        0.0,
+        0.9,
+        0.09999999999999999
+      ]
+    }
+  ]
+}

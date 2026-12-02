@@ -1,0 +1,553 @@
+{
+  "policies": {
+    "ordinary": {
+      "log_loss": {
+        "mean": 0.8973856746017371,
+        "low": 0.8908157292630156,
+        "high": 0.9039556199404587,
+        "episodes": 1000
+      },
+      "expected_log_loss": {
+        "mean": 0.893420858989796,
+        "low": 0.8873678424903367,
+        "high": 0.8994738754892552,
+        "episodes": 1000
+      },
+      "calibrations": {
+        "mean": 0,
+        "low": 0.0,
+        "high": 0.0,
+        "episodes": 1000
+      },
+      "before_change": {
+        "mean": 0,
+        "low": 0.0,
+        "high": 0.0,
+        "episodes": 1000
+      },
+      "after_change": {
+        "mean": 0,
+        "low": 0.0,
+        "high": 0.0,
+        "episodes": 1000
+      },
+      "cause_accuracy": {
+        "mean": 0.5,
+        "low": 0.5,
+        "high": 0.5,
+        "episodes": 847
+      },
+      "checkpoint_p_u": {
+        "mean": 0.12236705525808905,
+        "low": 0.10714202405948521,
+        "high": 0.13759208645669288,
+        "episodes": 847
+      },
+      "checkpoint_state_log_loss": {
+        "mean": 1.3036513251541624,
+        "low": 1.2526779841833011,
+        "high": 1.3546246661250236,
+        "episodes": 847
+      },
+      "probe_cost_bits": 0.0,
+      "by_cause": {
+        "U": {
+          "log_loss": {
+            "mean": 0.7486414304913951,
+            "low": 0.7356793886771676,
+            "high": 0.7616034723056225,
+            "episodes": 133
+          },
+          "expected_log_loss": {
+            "mean": 0.7327454701588096,
+            "low": 0.7311562754077026,
+            "high": 0.7343346649099167,
+            "episodes": 133
+          },
+          "calibrations": {
+            "mean": 0,
+            "low": 0.0,
+            "high": 0.0,
+            "episodes": 133
+          }
+        },
+        "W": {
+          "log_loss": {
+            "mean": 0.9528602918210768,
+            "low": 0.9446887537623301,
+            "high": 0.9610318298798235,
+            "episodes": 421
+          },
+          "expected_log_loss": {
+            "mean": 0.950693327663029,
+            "low": 0.9433212008915595,
+            "high": 0.9580654544344986,
+            "episodes": 421
+          },
+          "calibrations": {
+            "mean": 0,
+            "low": 0.0,
+            "high": 0.0,
+            "episodes": 421
+          }
+        },
+        "S": {
+          "log_loss": {
+            "mean": 0.8893770885419469,
+            "low": 0.8816100772096153,
+            "high": 0.8971440998742785,
+            "episodes": 446
+          },
+          "expected_log_loss": {
+            "mean": 0.8872731401626437,
+            "low": 0.8807721656035782,
+            "high": 0.8937741147217092,
+            "episodes": 446
+          },
+          "calibrations": {
+            "mean": 0,
+            "low": 0.0,
+            "high": 0.0,
+            "episodes": 446
+          }
+        }
+      }
+    },
+    "periodic": {
+      "log_loss": {
+        "mean": 0.7799676925827105,
+        "low": 0.7737128857623635,
+        "high": 0.7862224994030574,
+        "episodes": 1000
+      },
+      "expected_log_loss": {
+        "mean": 0.7779183497667658,
+        "low": 0.7735487996166158,
+        "high": 0.7822878999169157,
+        "episodes": 1000
+      },
+      "calibrations": {
+        "mean": 10,
+        "low": 10.0,
+        "high": 10.0,
+        "episodes": 1000
+      },
+      "before_change": {
+        "mean": 3.913,
+        "low": 3.700421810111158,
+        "high": 4.1255781898888415,
+        "episodes": 1000
+      },
+      "after_change": {
+        "mean": 6.087,
+        "low": 5.8744218101111585,
+        "high": 6.299578189888841,
+        "episodes": 1000
+      },
+      "cause_accuracy": {
+        "mean": 0.9090909090909091,
+        "low": 0.8897187420729583,
+        "high": 0.9284630761088598,
+        "episodes": 847
+      },
+      "checkpoint_p_u": {
+        "mean": 0.12447764587906826,
+        "low": 0.10927565872937069,
+        "high": 0.13967963302876585,
+        "episodes": 847
+      },
+      "checkpoint_state_log_loss": {
+        "mean": 0.7694503185178156,
+        "low": 0.6931146622593326,
+        "high": 0.8457859747762987,
+        "episodes": 847
+      },
+      "probe_cost_bits": 2.5,
+      "by_cause": {
+        "U": {
+          "log_loss": {
+            "mean": 0.7556991071966503,
+            "low": 0.7424578566250287,
+            "high": 0.768940357768272,
+            "episodes": 133
+          },
+          "expected_log_loss": {
+            "mean": 0.7395286356325182,
+            "low": 0.7351546988496257,
+            "high": 0.7439025724154108,
+            "episodes": 133
+          },
+          "calibrations": {
+            "mean": 10,
+            "low": 10.0,
+            "high": 10.0,
+            "episodes": 133
+          }
+        },
+        "W": {
+          "log_loss": {
+            "mean": 0.8126277144216705,
+            "low": 0.8036580082672233,
+            "high": 0.8215974205761176,
+            "episodes": 421
+          },
+          "expected_log_loss": {
+            "mean": 0.8131391144636793,
+            "low": 0.8068845584398321,
+            "high": 0.8193936704875264,
+            "episodes": 421
+          },
+          "calibrations": {
+            "mean": 10,
+            "low": 10.0,
+            "high": 10.0,
+            "episodes": 421
+          }
+        },
+        "S": {
+          "log_loss": {
+            "mean": 0.7563754339776517,
+            "low": 0.7466429049070912,
+            "high": 0.7661079630482123,
+            "episodes": 446
+          },
+          "expected_log_loss": {
+            "mean": 0.7561198969471566,
+            "low": 0.7496735555362074,
+            "high": 0.7625662383581059,
+            "episodes": 446
+          },
+          "calibrations": {
+            "mean": 10,
+            "low": 10.0,
+            "high": 10.0,
+            "episodes": 446
+          }
+        }
+      }
+    },
+    "adaptive": {
+      "log_loss": {
+        "mean": 0.790700813760359,
+        "low": 0.7814046154006281,
+        "high": 0.7999970121200898,
+        "episodes": 1000
+      },
+      "expected_log_loss": {
+        "mean": 0.7893840936449494,
+        "low": 0.7811984914570748,
+        "high": 0.7975696958328241,
+        "episodes": 1000
+      },
+      "calibrations": {
+        "mean": 2.189,
+        "low": 2.10878464542552,
+        "high": 2.26921535457448,
+        "episodes": 1000
+      },
+      "before_change": {
+        "mean": 0.562,
+        "low": 0.5008577653134721,
+        "high": 0.623142234686528,
+        "episodes": 1000
+      },
+      "after_change": {
+        "mean": 1.627,
+        "low": 1.5588472154960955,
+        "high": 1.6951527845039045,
+        "episodes": 1000
+      },
+      "cause_accuracy": {
+        "mean": 0.9008264462809917,
+        "low": 0.881709259257354,
+        "high": 0.9199436333046295,
+        "episodes": 847
+      },
+      "checkpoint_p_u": {
+        "mean": 0.11126239694397365,
+        "low": 0.09675098148268868,
+        "high": 0.12577381240525862,
+        "episodes": 847
+      },
+      "checkpoint_state_log_loss": {
+        "mean": 0.6679876152806573,
+        "low": 0.5841770266315854,
+        "high": 0.7517982039297292,
+        "episodes": 847
+      },
+      "probe_cost_bits": 0.54725,
+      "by_cause": {
+        "U": {
+          "log_loss": {
+            "mean": 0.7547929907828116,
+            "low": 0.7414842188531479,
+            "high": 0.7681017627124753,
+            "episodes": 133
+          },
+          "expected_log_loss": {
+            "mean": 0.7387850397493332,
+            "low": 0.7355446998556532,
+            "high": 0.7420253796430132,
+            "episodes": 133
+          },
+          "calibrations": {
+            "mean": 1.1353383458646618,
+            "low": 0.9263681801062037,
+            "high": 1.3443085116231197,
+            "episodes": 133
+          }
+        },
+        "W": {
+          "log_loss": {
+            "mean": 0.8101845354802942,
+            "low": 0.7995283178720193,
+            "high": 0.8208407530885692,
+            "episodes": 421
+          },
+          "expected_log_loss": {
+            "mean": 0.8102423794370611,
+            "low": 0.801528969104496,
+            "high": 0.8189557897696262,
+            "episodes": 421
+          },
+          "calibrations": {
+            "mean": 2.1401425178147266,
+            "low": 2.0146612278448317,
+            "high": 2.2656238077846216,
+            "episodes": 421
+          }
+        },
+        "S": {
+          "log_loss": {
+            "mean": 0.7830171671503166,
+            "low": 0.7653753403584586,
+            "high": 0.8006589939421745,
+            "episodes": 446
+          },
+          "expected_log_loss": {
+            "mean": 0.784783949810057,
+            "low": 0.7687098647544026,
+            "high": 0.8008580348657113,
+            "episodes": 446
+          },
+          "calibrations": {
+            "mean": 2.5493273542600896,
+            "low": 2.4468626239659725,
+            "high": 2.6517920845542067,
+            "episodes": 446
+          }
+        }
+      }
+    },
+    "hazard_only": {
+      "log_loss": {
+        "mean": 0.821387852961245,
+        "low": 0.814904107169219,
+        "high": 0.8278715987532709,
+        "episodes": 1000
+      },
+      "expected_log_loss": {
+        "mean": 0.8199337136085919,
+        "low": 0.8148527419537589,
+        "high": 0.8250146852634249,
+        "episodes": 1000
+      },
+      "calibrations": {
+        "mean": 64,
+        "low": 64.0,
+        "high": 64.0,
+        "episodes": 1000
+      },
+      "before_change": {
+        "mean": 17.64,
+        "low": 16.15659564638757,
+        "high": 19.123404353612433,
+        "episodes": 1000
+      },
+      "after_change": {
+        "mean": 46.36,
+        "low": 44.87659564638757,
+        "high": 47.84340435361243,
+        "episodes": 1000
+      },
+      "cause_accuracy": {
+        "mean": 0.7662337662337663,
+        "low": 0.7494227739914171,
+        "high": 0.7830447584761154,
+        "episodes": 847
+      },
+      "checkpoint_p_u": {
+        "mean": 0.20258819756699203,
+        "low": 0.18282956452034865,
+        "high": 0.22234683061363542,
+        "episodes": 847
+      },
+      "checkpoint_state_log_loss": {
+        "mean": 0.9925676205879933,
+        "low": 0.9305418724714541,
+        "high": 1.0545933687045326,
+        "episodes": 847
+      },
+      "probe_cost_bits": 16.0,
+      "by_cause": {
+        "U": {
+          "log_loss": {
+            "mean": 0.8483135189563208,
+            "low": 0.8356850044972673,
+            "high": 0.8609420334153742,
+            "episodes": 133
+          },
+          "expected_log_loss": {
+            "mean": 0.8346003696268769,
+            "low": 0.8261444174549466,
+            "high": 0.8430563217988072,
+            "episodes": 133
+          },
+          "calibrations": {
+            "mean": 64,
+            "low": 64.0,
+            "high": 64.0,
+            "episodes": 133
+          }
+        },
+        "W": {
+          "log_loss": {
+            "mean": 0.8767447355350118,
+            "low": 0.8674440508538291,
+            "high": 0.8860454202161944,
+            "episodes": 421
+          },
+          "expected_log_loss": {
+            "mean": 0.8749548508310492,
+            "low": 0.8671133856027307,
+            "high": 0.8827963160593677,
+            "episodes": 421
+          },
+          "calibrations": {
+            "mean": 64,
+            "low": 64.0,
+            "high": 64.0,
+            "episodes": 421
+          }
+        },
+        "S": {
+          "log_loss": {
+            "mean": 0.7611045320175208,
+            "low": 0.7532165891940346,
+            "high": 0.7689924748410071,
+            "episodes": 446
+          },
+          "expected_log_loss": {
+            "mean": 0.7636230319469631,
+            "low": 0.7595927171788485,
+            "high": 0.7676533467150778,
+            "episodes": 446
+          },
+          "calibrations": {
+            "mean": 64,
+            "low": 64.0,
+            "high": 64.0,
+            "episodes": 446
+          }
+        }
+      }
+    }
+  },
+  "adaptive_minus_control": {
+    "ordinary": {
+      "log_loss": {
+        "mean": -0.1066848608413782,
+        "low": -0.1163788436186841,
+        "high": -0.09699087806407229,
+        "episodes": 1000
+      },
+      "expected_log_loss": {
+        "mean": -0.10403676534484653,
+        "low": -0.11313808745791677,
+        "high": -0.09493544323177629,
+        "episodes": 1000
+      },
+      "calibrations": {
+        "mean": 2.189,
+        "low": 2.10878464542552,
+        "high": 2.26921535457448,
+        "episodes": 1000
+      },
+      "cause_accuracy": {
+        "mean": 0.40082644628099173,
+        "low": 0.38170925925735405,
+        "high": 0.4199436333046294,
+        "episodes": 847
+      }
+    },
+    "periodic": {
+      "log_loss": {
+        "mean": 0.010733121177648547,
+        "low": 0.002094025686587687,
+        "high": 0.019372216668709405,
+        "episodes": 1000
+      },
+      "expected_log_loss": {
+        "mean": 0.011465743878183679,
+        "low": 0.002953878430379331,
+        "high": 0.01997760932598803,
+        "episodes": 1000
+      },
+      "calibrations": {
+        "mean": -7.811,
+        "low": -7.89121535457448,
+        "high": -7.73078464542552,
+        "episodes": 1000
+      },
+      "cause_accuracy": {
+        "mean": -0.008264462809917356,
+        "low": -0.034505618980313305,
+        "high": 0.017976693360478597,
+        "episodes": 847
+      }
+    },
+    "hazard_only": {
+      "log_loss": {
+        "mean": -0.030687039200885915,
+        "low": -0.04010096624044182,
+        "high": -0.02127311216133001,
+        "episodes": 1000
+      },
+      "expected_log_loss": {
+        "mean": -0.030549619963642454,
+        "low": -0.03974139848220328,
+        "high": -0.021357841445081627,
+        "episodes": 1000
+      },
+      "calibrations": {
+        "mean": -61.811,
+        "low": -61.89121535457448,
+        "high": -61.73078464542552,
+        "episodes": 1000
+      },
+      "cause_accuracy": {
+        "mean": 0.1345926800472255,
+        "low": 0.10942414874607101,
+        "high": 0.15976121134837998,
+        "episodes": 847
+      }
+    }
+  },
+  "causes": {
+    "U": 133,
+    "W": 421,
+    "S": 446
+  },
+  "selected_traces": {
+    "S": {
+      "episode": 1,
+      "change_step": 31
+    },
+    "W": {
+      "episode": 2,
+      "change_step": 79
+    }
+  },
+  "adaptive_hazard_action_disagreements": 64099,
+  "adaptive_hazard_episodes_different": 1000
+}

@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "world_steps": 100000,
+  "decisions": 300600,
+  "main_episode_metrics": 3000,
+  "recovery_episode_metrics": 30,
+  "paired_recovery_snapshots": 10,
+  "planner_decisions": 100200,
+  "grid_refinement_action_flips": 2,
+  "max_grid_refinement_action_value_difference": 0.004535036914811386,
+  "checks": "source/artifact hashes; previous round unchanged; independent RNG/world; Bellman grid; action/forecast/update timing; exact baseline continuation; earliest eligible snapshots; all scores; recovery streaks; paired intervals; 400-grid numerical sensitivity"
+}

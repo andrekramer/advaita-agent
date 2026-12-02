@@ -1,0 +1,21 @@
+{
+  "status": "complete",
+  "artifacts": {
+    "episode-metrics.csv": "6db71fe6367fcf50be2e844a187c9ca299e51ff620ac0b3fc2ed2b327e0615e2",
+    "exact-checks.json": "ae074a09dd406101a96e148df6c5c374208ce40c4048bf5a522298697fed14bd",
+    "manifest.json": "c649fe5a26454889090421797479d2152bcf259e1dd3835692c98837d6c6671b",
+    "report.txt": "8275589314af37982a8d54baa3494d88462e470430eaee2ab4278c5c8355b908",
+    "summary.json": "29f83dc81aec50185fc7cc92fb4820107eb73807b43a4c93fcc9a3a042234a77",
+    "trace-S.csv": "d856d473e18327530f1d08cd99f2e2b86b1c847ba79e25888bfb6424743cdc4c",
+    "trace-W.csv": "d2aec089f98f6f5e64529b66035b5b9b26becdf3c186ccb2f183731b16c3c23e",
+    "traces.jsonl.gz": "67295177f61cf28d436025fd5b3b0a31839549804cc01fc06ea5bb582390dbe4",
+    "worlds.jsonl.gz": "0a13359f4784eb874dbe581a25b824b4c4917b141e6d0b0f84f64c4a7b925f03",
+    "completion-original.json": "b88087add1a3d7a31e7f78440c61a71d47da9d0f4585af8cdae34c1157d68f25",
+    "artifact-recovery.json": "b878f6cc5464046cd244f2dcc20081afe5383b562904f97decbadc34f0590b71",
+    "findings.txt": "f520cb7bbb1a4c4ad74e431f269c66d7ab026af111fe6717c78bc0cf572cd0fd",
+    "audit.json": "a554ad153210cf4a8e2dc7014d642c803df46ade911ea171e0912a877d45cf2e"
+  },
+  "decisions": 400000,
+  "artifact_recovery": "artifact-recovery.json",
+  "verification": "Independent replay passed for all 400000 decisions and 4000 episode metrics."
+}

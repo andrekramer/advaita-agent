@@ -1,0 +1,15 @@
+{
+  "status": "complete",
+  "artifacts": {
+    "episode-metrics.csv": "6db71fe6367fcf50be2e844a187c9ca299e51ff620ac0b3fc2ed2b327e0615e2",
+    "exact-checks.json": "ae074a09dd406101a96e148df6c5c374208ce40c4048bf5a522298697fed14bd",
+    "manifest.json": "c649fe5a26454889090421797479d2152bcf259e1dd3835692c98837d6c6671b",
+    "report.txt": "8275589314af37982a8d54baa3494d88462e470430eaee2ab4278c5c8355b908",
+    "summary.json": "29f83dc81aec50185fc7cc92fb4820107eb73807b43a4c93fcc9a3a042234a77",
+    "trace-S.csv": "d856d473e18327530f1d08cd99f2e2b86b1c847ba79e25888bfb6424743cdc4c",
+    "trace-W.csv": "d2aec089f98f6f5e64529b66035b5b9b26becdf3c186ccb2f183731b16c3c23e",
+    "traces.jsonl.gz": "67295177f61cf28d436025fd5b3b0a31839549804cc01fc06ea5bb582390dbe4",
+    "worlds.jsonl.gz": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "decisions": 400000
+}

@@ -1,0 +1,140 @@
+Reflective learner — findings, 2 December 2026
+
+The learner can use its observations to choose a useful check of its own
+sensor, within the supplied model. Adaptive checking substantially improves
+physical-bit prediction over passive observation while using few reference
+probes. It does not achieve the lowest prediction loss: periodic checking is
+slightly better, at greater probe expenditure.
+
+What ran
+
+The five announced-change acceptance checks were evaluated deterministically.
+All ordinary transcripts of length 20 are covered by their sufficient statistic
+(the number of ones), and invariance under both possible next observations
+establishes the stopping and negative-control results by induction. The two
+possible first calibration outcomes are weighted exactly for classification
+accuracy. These are exact checks, not Monte Carlo accuracy estimates.
+
+The unannounced-change comparison used seed 20261202 and 1,000 episodes of
+100 steps for each of four policies. The first three are the requested passive,
+every-tenth-step, and adaptive policies. The fourth is the discussed hazard-only
+action selector: it advances a prior with elapsed time but never conditions its
+action-selection beliefs on observations. Its separate prediction filter does
+use the selected observations. Each policy shares the same latent schedule,
+potential sensor observations, and independent held-out scoring draws.
+
+There were 421 source reversals, 446 sensor inversions, and 133 unchanged
+episodes. There were 847 episodes with the required ten steps of follow-up.
+The known hazard is applied before each decision. Held-out scoring uses the
+state after that transition and a forecast made before receiving the sensor bit.
+
+Known-answer checks
+
+All five passed. The first calibration yields 0.5310044064 bits of information;
+the next yields 0.2110814521 bits. At a 0.25-bit charge, the announced-change
+policy therefore makes exactly one calibration in 20 decisions. Its expected
+cause-classification accuracy is 90%, versus 50% for passive observation and
+the uninformative-probe control. Bayes, square-root weighting, and the angular
+update agree within 1.45e-15, including sequential updates and strong evidence.
+The derivative check and the distinction between finite and linear turns pass.
+
+Measured comparison
+
+Policy       Log loss     Probes    Probe charge   Cause accuracy
+             bits/bit    /episode  bits/episode   at change+10
+Passive      0.897386      0.000       0.00000       50.00%
+Periodic     0.779968     10.000       2.50000       90.91%
+Adaptive     0.790701      2.189       0.54725       90.08%
+Hazard-only  0.821388     64.000      16.00000       76.62%
+
+Lower prediction loss is better. Probe charge is the policy's information
+utility penalty, not a component of the per-bit prediction score. There is no
+predeclared aggregate objective combining these two reported quantities.
+
+Adaptive minus passive loss is -0.106685 bits/bit, with a paired descriptive
+95% interval [-0.116379, -0.096991]. Adaptive minus periodic loss is +0.010733,
+with interval [+0.002094, +0.019372]. Adaptive uses 78.11% fewer probes than
+periodic. Their cause-accuracy difference is -0.83 percentage points, with
+interval [-3.45, +1.80]; this is not evidence of equivalence.
+
+Adaptive makes 0.562 pre-change and 1.627 post-change probes per episode on
+average. Pre-change counts include unchanged episodes. Its mean posterior P(U)
+at the cause checkpoint is 0.1113; periodic's is 0.1245. Full three-state log
+loss at that checkpoint is 0.6680 for adaptive and 0.7695 for periodic.
+These additional measures separate cause discrimination from change detection.
+
+The hazard-only selector calibrates at every step from 37 through 100. Because
+it ignores answers, it cannot stop after resolving uncertainty. Adaptive and
+hazard-only actions differ at 64,099 of 100,000 paired decisions. Adaptive has
+both lower loss and fewer probes than this control. This supports a role for
+observation-dependent selection, but does not isolate timing at matched budgets
+or establish superiority over other possible clock-based schedules.
+
+Selected traces: a success and a failure
+
+Trace selection was fixed in advance: the lowest-numbered eligible episode of
+each changed cause, without inspecting its performance. The CSV files contain
+all 100 steps, actions, observed bits, pre-action forecasts, gains, priors,
+posteriors, and annotations. Ground truth in these evaluator exports never
+enters the learner.
+
+Sensor inversion, episode 1 (trace-S.csv): the change occurs at step 31. The
+adaptive learner first calibrates at step 34 and sees zero. P(S) rises from
+0.3615 to 0.8360. Another zero at step 35 takes P(S) to 0.9788. It then uses
+ordinary observations and ends with P(S)=0.9874. Its final physical-bit forecast
+is 0.7924, close to the true 0.8.
+
+Source reversal, episode 2 (trace-W.csv): the change occurs at step 79. A
+calibration at step 83 returns one, favouring source reversal over sensor
+inversion. Subsequent reference readings at steps 94 and 95 are both zero:
+two misleading readings from the still-correct 90%-reliable sensor. After the
+second, the learner assigns P(S)=0.9259 and stops calibrating. It ends with
+P(S)=0.9241 and forecasts a physical one with probability 0.7563, although the
+true probability is 0.2.
+
+This is an informative limitation of the cost-sensitive stopping rule.
+Once it becomes confidently wrong, ordinary observations cannot resolve that
+mistake. The repeated-calibration consistency theorem does not apply to a
+policy that stops checking. The fixed first run's residual 10% error already
+exhibits the same issue in simpler form.
+
+What follows, and what remains open
+
+The algebra establishes identifiability through the reference and equivalence
+of coordinate descriptions. The simulation establishes the measured trade-off
+for this policy, seed, and correctly specified world. The experiment supplies
+the causal hypotheses, likelihoods, reference reliability, and hazard. It does
+not demonstrate discovery of those structures, learned goals, a quantum
+advantage, the full R-rule, or a physical realization inside Mostaque's field.
+
+No parameters or seeds were changed after inspecting results, and no new
+experimental conditions were added after the fixed batch. A future study
+could address mistaken confidence or compare schedules at matched probe
+budgets; neither was run here.
+
+Verification and artifact recovery
+
+Four deterministic test methods cover the five acceptance checks plus timing,
+the input boundary, three-state square-root updates, and outcome-independent
+hazard selection. An independent audit uses the alternative mutual-information
+identity H(Y)-E[H(Y|state)] to check all actions. It also checks all 100,000
+world steps, 400,000 decisions, 4,000 episode summaries, and paired intervals.
+
+The initial saved world log was empty for an undetermined reason. The same
+source, protocol and seed were reproduced in a separate directory. Every
+uncompressed decision-trace byte and all metrics, summaries, selected traces,
+exact checks, report and source manifest matched. The reproduction passed the
+independent audit. Only the empty world log was restored from that reproduction.
+The original completion record and a detailed recovery record are preserved
+as completion-original.json and artifact-recovery.json. audit.json records the
+audit of the recovered delivered artifacts. No additional seeds were used.
+
+Reproduce from the repository root, choosing an unused output directory:
+
+python3 -B -m unittest discover -s reflect -p 'test_reflect.py' -v
+python3 -B reflect/run_experiment.py --out /tmp/reflect-reproduction
+python3 -B reflect/audit.py /tmp/reflect-reproduction
+
+The runner refuses to overwrite an existing output directory. Machine-readable
+results and intervals are in summary.json; per-episode data are in
+episode-metrics.csv; full evaluator records and traces are compressed JSONL.

@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "artifacts": {
+    "main-metrics.csv": "57954cc37b5fb09d8c38e92301a5d8748dbcfcd57df4eefc55e537c1a5585501",
+    "manifest.json": "cdc23d20e3a279145e89f211848ba4a352a8b679211d15cb6b326b0ced941aff",
+    "numerical-validation.json": "13caf19f65b276da7af264adfb1773713fcad496fd5ab3a84913ccd4dc44a816",
+    "recovery-metrics.csv": "94bb9dc9e373095c1a949faced8d684cdda9b4c2021d68e13a6762569a0f4e45",
+    "recovery-snapshots.json": "cf9fa58d304e2aca4fa1dfda6f0d7e67b259f3877b3e445af8c0833d9a15df82",
+    "recovery-trace-adaptive.csv": "e34d82c1b4331115933676f27ae43898095b2e5b48801de79615e9562b0a2ce8",
+    "recovery-trace-adaptive_recheck.csv": "1541766fe3b02ae3adc9ede1366b813902c31cfd65c1de7362f54eb8e9112dc5",
+    "recovery-trace-future_value.csv": "092846197583d489a6ead26e2a153bef08fdebf584f06c9b5a2dd446555e7411",
+    "summary.json": "16f884d593183e159cb8b4e1ffae6b3655292e12a0e0828538d4903827ccae12",
+    "traces.jsonl.gz": "7061d035e3ea35b0c3131f3f40fa136d5cc4dfa24d83f6c577bfd73e1771247f",
+    "worlds.jsonl.gz": "64c8104daea8685af949e138ce46e4eca8e39be97be4b378089aab3a22f589a1",
+    "audit.json": "beda26828e928ed8af5aa94ba5e6b5c4aed17d95f3f2a58f475d025e1fe7dc62",
+    "report.txt": "e9d852dfd660065f2b7c01e48c155c2d7e84e251625a9afe8d5260d34d212e17",
+    "findings.txt": "e020d08b011f30a3d15a294ccbaf551985fa1e12ff2937cd8012b635360d0629"
+  }
+}
