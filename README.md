@@ -1,5 +1,7 @@
 # advaita-agent
 
+# STATUS: PAUSED
+
 The project asks whether a system **can learn, can be interpreted and can be
 steered**. It combines learning from experience with construction and revision
 by humans and AI agents.
